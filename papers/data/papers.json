@@ -1,7 +1,9 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "papers": [
   {
+   "figures": [],
+   "usage": "unverified",
    "key": "W7236999835",
    "title": "Constraining Jet Structure in Low-Luminosity Gamma-Ray Bursts: A Comparative Analysis of Jets in GRB 161219B",
    "year": 2026,
@@ -22,11 +24,17 @@
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
-   ],
-   "figures": [],
-   "usage": "unverified"
+   ]
   },
   {
+   "figures": [
+    {
+     "file": "figures/W7225995047_0.png",
+     "caption": "Distributions of the kinetic energy $E_k$ inferred for the 15 SC bursts using afterglowpy (blue) and VegasAfterglow (red). The dashed vertical lines mark the corresponding median values, $ (E_k/erg) = 49.58$ and $49.60$. The agreement between the two distributions indicates that the treatment of the early blast-wave dynamics has a negligible effect on the inferred kinetic energies.",
+     "matched": true
+    }
+   ],
+   "usage": "used",
    "key": "W7225995047",
    "title": "Jet energetics and remnant magnetism in short gamma-ray bursts from binary neutron-star mergers: A statistical study via broadband afterglow modeling",
    "year": 2026,
@@ -39,7 +47,7 @@
     "Hui Sun",
     "Jihui Zhang"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2611.16225",
    "arxiv": "2611.16225",
    "abstract": "Short gamma-ray bursts (sGRBs) are believed to originate from compact binary mergers, particularly binary neutron star (BNS) mergers, providing a probe of jet energetics and merger remnants. We compile broadband afterglow observations of 40 sGRBs and perform forward-shock modeling with off-axis Gaussian jets, excluding data potentially affected by additional energy injection. We derive distributions of beaming-corrected jet kinetic energy $E_k$ and radiative efficiency $\u03b7_\u03b3$, and combine these with binary population synthesis and numerical simulations to infer remnant black hole (BH) magnetic fields assuming the Blandford-Znajek (BZ) jet-launching mechanism. For the 15 strictly constrained bursts, we find a median $E_k\\simeq3.8\\times10^{49}$ erg and $\u03b7_\u03b3\\simeq0.35$, with respective 68% intervals of $[5.1\\times10^{48},1.9\\times10^{50}]$ erg and [0.09, 0.79]. The inferred magnetic field supplied by the accretion disk and threading the BH horizon is approximately $7\\times10^{15}$ G, with a 68% credible interval of $[2.3\\times10^{15},2.4\\times10^{16}]$ G, depending slightly on the neutron star equation of state. The full sample yields a higher median field of approximately $2\\times10^{16}$ G, with the high-energy and high-field tails predominantly contributed by less well-constrained bursts. These results provide statistical constraints on sGRB jet energetics and suggest characteristic BH magnetic fields of order $10^{16}$ G. Comparison with pre-merger neutron star magnetic fields indicates a characteristic amplification factor of $\u03b7_B\\sim10^3$, providing an observational constraint on magnetic field amplification during BNS mergers and subsequent BH formation.",
@@ -60,17 +68,22 @@
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
-   ],
+   ]
+  },
+  {
    "figures": [
     {
-     "file": "figures/W7225995047_0.png",
-     "caption": "Distributions of the kinetic energy $E_k$ inferred for the 15 SC bursts using afterglowpy (blue) and VegasAfterglow (red). The dashed vertical lines mark the corresponding median values, $ (E_k/erg) = 49.58$ and $49.60$. The agreement between the two distributions indicates that the treatment of the early blast-wave dynamics has a negligible effect on the inferred kinetic energies.",
+     "file": "figures/W7225998074_0.png",
+     "caption": "Multiwavelength light curves of the afterglow (top panel) and the corresponding marginalized posterior distribution (bottom panel). The afterglow is modeled as a top-hat jet propagating through a uniform ISM, with the initial bulk Lorentz factor and the ISM number density assigned Gaussian priors of $ _0 N(500, 150^2)$ and $n_ISM N(10, 5^2)$, respectively. The light curves and posterior distributions are obtained \u2026",
+     "matched": true
+    },
+    {
+     "file": "figures/W7225998074_1.png",
+     "caption": "Multiwavelength afterglow light curves (top panel) along with the corresponding marginalized posterior distribution (bottom panel). The afterglow is described by a top-hat jet propagating through a uniform ISM, with all model parameters allowed to vary. The light curves and posterior distributions are obtained using Posterior-1 from Table .",
      "matched": true
     }
    ],
-   "usage": "used"
-  },
-  {
+   "usage": "used",
    "key": "W7225998074",
    "title": "EP250226a: A fast X-ray transient associated with GRB 250226A and its multiwavelength afterglow properties",
    "year": 2026,
@@ -145,7 +158,7 @@
     "Xue-Feng Wu",
     "Wei Yuan"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2611.16421",
    "arxiv": "2611.16421",
    "abstract": "Recent advances in fast X-ray transient studies have been driven by the wide-field, sensitive soft X-ray monitoring capabilities of the Einstein Probe (EP), enabling the prompt detection and localization of previously underexplored events. EP observations offer new opportunities to investigate the origins, emission mechanisms, and population properties of newly discovered fast X-ray transients. We present multiwavelength observations of EP250226a, an extragalactic fast X-ray transient associated with GRB 250226A. We jointly analyze the prompt emission from soft X-rays to gamma rays and the X-ray afterglow spectra. We collect optical photometric data, perform empirical and afterglow model-based analyses, and present optical-to-infrared spectroscopy, measuring the equivalent widths of absorption lines. The spectroscopic redshift is $z = 3.314$, and the isotropic-equivalent gamma-ray energy is $E_\\mathrm{iso}\\simeq7.32\\times10^{53}$ erg. Its location in the Amati diagram is consistent with a massive-star core-collapse origin (Type II GRB). The fluence ratio $\\rm{S}(25-50\\,\\rm{keV})/\\rm{S}(50-100\\,\\rm{keV})=0.57\\pm0.06$ supports its classification as a classical GRB. The X-ray and optical afterglows show achromatic behavior. Among the models considered, a top-hat jet propagating into a uniform interstellar medium best describes the multiwavelength afterglow. This model suggests a highly collimated, nearly on-axis jet, with an isotropic-equivalent kinetic energy of $E_\\mathrm{k,iso}\\simeq4.07\\times10^{55}$ erg, a gamma-ray radiative efficiency of $\u03b7_\u03b3\\simeq 1.77\\%$, and a low magnetic-field energy fraction of $\\log \u03b5_\\mathrm{B,FS} \\simeq -6.52$. EP250226a exhibits typical long-duration GRB properties, with the first soft X-ray peak coinciding with the gamma-ray prompt emission, while the soft X-ray emission lasts significantly longer than the gamma-ray emission.",
@@ -154,20 +167,7 @@
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
-   ],
-   "figures": [
-    {
-     "file": "figures/W7225998074_0.png",
-     "caption": "Multiwavelength light curves of the afterglow (top panel) and the corresponding marginalized posterior distribution (bottom panel). The afterglow is modeled as a top-hat jet propagating through a uniform ISM, with the initial bulk Lorentz factor and the ISM number density assigned Gaussian priors of $ _0 N(500, 150^2)$ and $n_ISM N(10, 5^2)$, respectively. The light curves and posterior distributions are obtained \u2026",
-     "matched": true
-    },
-    {
-     "file": "figures/W7225998074_1.png",
-     "caption": "Multiwavelength afterglow light curves (top panel) along with the corresponding marginalized posterior distribution (bottom panel). The afterglow is described by a top-hat jet propagating through a uniform ISM, with all model parameters allowed to vary. The light curves and posterior distributions are obtained using Posterior-1 from Table .",
-     "matched": true
-    }
-   ],
-   "usage": "used"
+   ]
   },
   {
    "figures": [
@@ -241,9 +241,9 @@
     "S. -N. Zhang",
     "S.-L. Xiong",
     "Y. -W. Dong",
-    "Liu Jt"
+    "J-T Liu"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2610.41005",
    "arxiv": "2610.41005",
    "abstract": "In 2024, two new missions were launched to detect high-energy transients. EP and SVOM aim to observe soft transients from X-ray rich gamma-ray bursts (XRR), X-ray flashes (XRF), to fast X-ray transients (FXT). GRB 241113B, the first soft gamma-ray burst (GRB) jointly detected by EP and SVOM from soft X-rays to gamma-rays (0.5--1000~keV). GRB 241113B has an $E^{obs}_{peak} \\approx 35$ keV and a redshift (z) likely between 0.5 and 3.5, with $T_{90,\u03b3} \\approx 42$~s (4--30~keV). This burst can be classified as either an XRR or XRF, depending on the fluence ratio used. The afterglow is achromatic and featureless with a normal decay ($\u03b1\\approx -1.40$). The prompt emission does not satisfy the shock-breakout relation, and thus a geometry comprised of a jet is preferred. However, the afterglow fitting favors a jet viewed on-axis dominated by synchrotron emission due to electrons in a slow cooling regime, interacting with a wind medium. The bulk Lorentz factor ($\u0393$) indicates that the motion of the jet is ultrarelativistic ($\u0393_{0}>100$), which discards the dirty fireball model. Hence, the jet baryon loading should be compatible with that of classical GRBs (C-GRBs). The prompt spectral properties of GRB 241113B ($\u03b1$, $E^{\\mathrm{obs}}_{\\mathrm{peak}}$, $E_{\u03b3,iso}$) are comparable to those of XRFs/XRRs and are in the continuity of the C-GRB distributions, setting it apart from the extragalatic FXT population solely detected by EP. Hence, the SVOM mission, with the benefit brought by the instrument ECLAIRs with its high sensitivity and low energy threshold (at 4keV), is able to detect the potential $\u03b3$-ray counterpart of soft transients also observed by EP and help to differentiate them from FXTs. The latter show the interest of the joint operation of both missions to better study the landscape of soft transients.",
@@ -282,7 +282,7 @@
     "Simone Dichiara",
     "Vincenzo Galluzzi",
     "Narjes Shahamat",
-    "Ivan Agudo",
+    "I. Agudo",
     "Jes\u00fas Aceituno",
     "Malte Busmann",
     "M. D. Caballero\u2010Garc\u00eda",
@@ -307,7 +307,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/aea990",
    "arxiv": "2605.23818",
-   "abstract": "We present a multiwavelength study of GRB 260310A, a nearby long-duration gamma-ray burst (GRB) at z \u2243 0.153 associated with a broad-lined Type Ic supernova. Despite its modest prompt gamma-ray output, E \u03b3 ,iso \u2243 3.5 \u00d7 10 50 erg, GRB 260310A exhibits one of the brightest afterglows ever observed in the X-ray, optical, and radio bands. Its apparent brightness is not its only remarkable feature. The optical afterglow displays a delayed onset, characterized by a slow rising phase, with slope \u03b1 \u2248 \u22121, and a late peak at \u223c0.1 day. We argue that the combination of weak prompt emission, hard peak energy, and late afterglow onset is naturally explained by a GRB jet viewed off-axis. The radio spectral energy distributions are consistent with synchrotron radiation and indicate the presence of both reverse- shock (RS) and forward-shock (FS) components, thus providing a first test of RS models in an off-axis geometry. The X-ray afterglow displays a prominent rebrightening, monitored for up to \u223c68 days with no evidence of spectral evolution. A low level of linear polarization, \u03a0 \u2248 1.7%, is measured at 15 GHz at T 0 + 55 days and suggests that, at these late times, the FS is the dominant emission component from radio to X-rays. This late-time rebrightening represents a critical test for the two-component jet model. If interpreted as the emergence of a narrow jet core viewed further off-axis, it would imply extreme luminosities and energetics for an on-axis observer.",
+   "abstract": "We present a multiwavelength study of GRB 260310A, a nearby long-duration gamma-ray burst (GRB) at z \u2243 0.153 associated with a broad-lined Type Ic supernova. Despite its modest prompt gamma-ray output, E \u03b3,iso \u2243 3.5 \u00d7 10 50 erg, GRB 260310A exhibits one of the brightest afterglows ever observed in the X-ray, optical, and radio bands. Its apparent brightness is not its only remarkable feature. The optical afterglow displays a delayed onset, characterized by a slow rising phase, with slope \u03b1 \u2248 \u22121, and a late peak at \u223c0.1 day. We argue that the combination of weak prompt emission, hard peak energy, and late afterglow onset is naturally explained by a GRB jet viewed off-axis. The radio spectral energy distributions are consistent with synchrotron radiation and indicate the presence of both reverse- shock (RS) and forward-shock (FS) components, thus providing a first test of RS models in an off-axis geometry. The X-ray afterglow displays a prominent rebrightening, monitored for up to \u223c68 days with no evidence of spectral evolution. A low level of linear polarization, \u03a0 \u2248 1.7%, is measured at 15 GHz at T 0 + 55 days and suggests that, at these late times, the FS is the dominant emission component from radio to X-rays. This late-time rebrightening represents a critical test for the two-component jet model. If interpreted as the emergence of a narrow jet core viewed further off-axis, it would imply extreme luminosities and energetics for an on-axis observer.",
    "institutes": [
     {
      "id": "02p77k626",
@@ -560,8 +560,8 @@
    ],
    "journal": "Nature Astronomy",
    "doi": "10.1038/s41550-026-03007-0",
-   "arxiv": null,
-   "abstract": "",
+   "arxiv": "2603.28699",
+   "abstract": "Gamma-ray bursts (GRBs), among the most energetic events in the universe, are traditionally classified into long-duration GRBs, lasting over two seconds, and short-duration GRBs, lasting less than two seconds1 . Long GRBs are typically associated with the collapse of massive stars (Type II), while short GRBs arise from the merger of compact binary objects (Type I) 2\u20135. Due to their different origins, they exhibit distinct statistical properties in observations, which serve as valuable criteria for GRB classification4, 6\u201311. In this study, we report a peculiar gamma-ray burst, GRB 160425A, which consists of a short-sharp duration burst (G1) followed by a long-broad duration burst (G2) separated by only four minutes. In particular, multiple observational indicators, including duration, pulse shape 12, minimum variability13, 14 , spectral index 15, spectral lag6, 16\u201318, hardness ratio 19, 20, EHD11 and \u03f5 7 parameters, as well as the Amati and Norris correlations 6, 21, all consistently categorize G1 as a Type-I merger-origin GRB and G2 as a Type-II collapsar-origin GRB. This coexistence of merger and collapsar signatures in a single event challenges existing progenitor models, necessitating a re-evaluation of GRB classification and progenitor scenarios.",
    "institutes": [
     {
      "id": "I109935558",
@@ -776,6 +776,7 @@
     }
    ],
    "sources": [
+    "ads",
     "openalex:cites"
    ]
   },
@@ -873,7 +874,7 @@
     "X. -F. Wu",
     "Wei Yuan"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2610.21583",
    "arxiv": "2610.21583",
    "abstract": "GRB 251222A is a long-duration gamma-ray burst at a spectroscopic redshift of $z=3.171$. It was detected by the EP as the soft X-ray transient EP251222b before and during the gamma-ray emission. We performed a multi-wavelength (EP/WXT, fermi/GBM, swift/XRT and optical/NIR) investigation of this event. Its prompt soft X-ray and gamma-ray features, together with two afterglow rebrightenings, allow us to examine a possible connection between the prompt ejecta and the afterglow. We consider a multiple-shell scenario in which a faster, narrower shell catches up with a slower, wider shell. We assume that the selected pulse groups trace different ejecta and that the late X-ray flare marks their collision. Under these assumptions, we represent the post-collision outflow by an effective merged core and an outer annular component. A joint fit to the multi-band afterglow gives a Lorentz factor of $\u0393_c\\approx293$ for the merged core and $\u0393_{1,w}\\approx228$ for the outer component. The sample-wise collision mapping gives an energy release of $E_{\\rm diss}=(1.6^{+2.1}_{-0.9})\\times10^{52}$ erg and a dynamical dissipation efficiency of $0.37^{+0.07}_{-0.14}\\%$. EP251222b can therefore be used to test a prompt--afterglow connection through shell collisions, although it does not uniquely establish this interpretation.",
@@ -1084,7 +1085,7 @@
     "M. P\u00e9rez-Torres",
     "J. Yang"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2610.02988",
    "arxiv": "2610.02988",
    "abstract": "We present very long baseline interferometry (VLBI) observations of GRB221009A obtained with the global-VLBI network at 5 GHz between 231 and 750 days after the burst. The quality of our observations allowed us to measure the sub-milliarcsecond full-width at half maximum of the source surface brightness distribution with a one-sigma equivalent error of 13% and 30% at 231 and 391 days post-burst, respectively. By fitting the temporal evolution of these new size measurements alongside those previously published in the literature at 5 and 8 GHz with a single power law $\\propto t^a$, we find a slope of $a = 0.52^{+0.14}_{-0.12}$. Using the public code VegasAfterglow, we model the 5 GHz size evolution considering the afterglow emission of the forward shock produced by a jet decelerating in either a homogeneous interstellar medium (ISM) or into a surrounding medium with a wind-like density profile. The model constrains the collimation-corrected Sedov ratio, that is, the ratio of the jet kinetic energy $E_\\mathrm{jet}$ to the density of the surrounding medium ($n$ in the ISM scenario, or $A_\\star$ in the wind scenario), in the range $\\log[(E_\\mathrm{jet}/n)\\,\\mathrm{erg}^{-1}\\,\\mathrm{cm}^{-3}] = 54.2^{+0.4}_{-0.5}$ for the ISM scenario and $\\log[(E_\\mathrm{jet}/A_\\star)\\,\\mathrm{erg}^{-1}] = 51.7^{+0.4}_{-0.2}$ for the wind scenario. Among the works in the literature that fit the light curves and spectra of GRB221009A based on the standard afterglow model, and which can be reproduced with VegasAfterglow, none has best-fitting parameters that are compatible with these constraints within $2\u03c3$. Moreover, we show that their predicted size evolution is not compatible with the observed one. Our results highlight the importance of size measurements of GRB afterglows as an independent probe of their dynamics, structure, and emission mechanisms.",
@@ -1214,13 +1215,13 @@
     "V. Buat",
     "Dominika \u010eurov\u010d\u00edkov\u00e1",
     "Luca Izzo",
-    "J. K. Leung",
+    "James K. Leung",
     "Geoffrey Mo",
     "Y.-L. Qiu",
     "Susanna Diana Vergani",
     "J. Wang",
     "J. Y. Wei",
-    "L. P. Xin",
+    "Li-Ping Xin",
     "Robert Mochkovitch",
     "B. Zhang",
     "H. B. Cai",
@@ -1743,7 +1744,7 @@
    "type": "article",
    "authors": [
     "Dylan A. Dutton",
-    "Daniel Reichart"
+    "Daniel E. Reichart"
    ],
    "journal": "Publications of the Astronomical Society of the Pacific",
    "doi": "10.1088/1538-3873/aead21",
@@ -1832,7 +1833,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/aea6bf",
    "arxiv": "2606.28561",
-   "abstract": "SN 2024abup is a nearby broad-lined Type Ic supernova (SN Ic-bl) in NGC 0681 at a distance of 23.3 \u00b1 1.6 Mpc. As energetic explosions of massive stars, SNe Ic-bl are considered a plausible site for rapid-neutron capture nucleosynthesis ( r -process) and chemical enrichment from short-lived progenitors. They may also contribute to dust production in the early Universe. We present JWST near- to mid-infrared (NIR+MIR) observations (1\u201314 \u03bc m) of SN Ic-bl 2024abup at +41 days after the V -band maximum (+54 days after explosion), the first-ever JWST+MIR observation of an SN Ic-bl along with radio and optical data. Using the spectral synthesis code SUMO , we identify the observed broad IR line features in SN 2024abup and find significant contributions from C, O, Mg, and carbon monoxide (CO)\u2014the earliest detection of molecules in a core-collapse SN so far. The spectrum shows continuum emission at wavelengths greater than 1.5 \u03bc m, which could be explained by dust\u2014preexisting, newly formed, or a combination\u2014heated by the SN. We do not find unambiguous evidence for infrared signatures of r -process elements, though our search is hampered by the presence of many broad and blended features from the non- r -process elements such as [Te iii ] + Mg ii at 2.1 \u03bc m. These new observations indicate that SNe Ic-bl could be a contributor to early-universe dust production and suggest that if r -process elements are produced, revealing their presence from spectra requires very high-quality data and models to disentangle blends.",
+   "abstract": "SN 2024abup is a nearby broad-lined Type Ic supernova (SN Ic-bl) in NGC 0681 at a distance of 23.3 \u00b1 1.6 Mpc. As energetic explosions of massive stars, SNe Ic-bl are considered a plausible site for rapid-neutron capture nucleosynthesis (r -process) and chemical enrichment from short-lived progenitors. They may also contribute to dust production in the early Universe. We present JWST near- to mid-infrared (NIR+MIR) observations (1\u201314 \u03bc m) of SN Ic-bl 2024abup at +41 days after the V -band maximum (+54 days after explosion), the first-ever JWST+MIR observation of an SN Ic-bl along with radio and optical data. Using the spectral synthesis code SUMO, we identify the observed broad IR line features in SN 2024abup and find significant contributions from C, O, Mg, and carbon monoxide (CO)\u2014the earliest detection of molecules in a core-collapse SN so far. The spectrum shows continuum emission at wavelengths greater than 1.5 \u03bc m, which could be explained by dust\u2014preexisting, newly formed, or a combination\u2014heated by the SN. We do not find unambiguous evidence for infrared signatures of r -process elements, though our search is hampered by the presence of many broad and blended features from the non- r -process elements such as [Te iii] + Mg ii at 2.1 \u03bc m. These new observations indicate that SNe Ic-bl could be a contributor to early-universe dust production and suggest that if r -process elements are produced, revealing their presence from spectra requires very high-quality data and models to disentangle blends.",
    "institutes": [
     {
      "id": "02bfwt286",
@@ -2075,7 +2076,7 @@
    "authors": [
     "Ansh Muthiyan"
    ],
-   "journal": "UNC Libraries",
+   "journal": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
    "doi": "10.17615/rrrw-9h20",
    "arxiv": null,
    "abstract": "The density profile of the circumburst medium (CBM) surronding gamma-ray bursts (GRBs) has been assumed to be incredibly simplistic in historical GRB modeling efforts. These modeling efforts model the characteristics of the GRB, its progenitor and its CBM using the observed afterglow. Recently, AMpy was created and used at UNC to show preliminary evidence that the simplistic assumptions regarding CBMs are physically inaccurate. This work involved integrating the VegasAfterglow afterglow model into the AMpy fitting framework. The integration of VegasAfterglow into AMpy permitted the validation of AMpy's intial work and further exploration of the affects of the density profile on the observed afterglow. The use of VegasAfterglow integrated in AMpy showed that only 20% of the GRB afterglows modeled had CBMs consistent with the simplisitic assumptions. Those simplistic assumptions also led previous works to conclude many of the GRB afterglows we modeled were off-axis. Based on theory, off-axis GRBs are preditced to be rare, but many of the GRB afterglows we modeled were previously considered off-axis. This work provided evidence that those GRBs were not off-axis, but rather had CBMs density profiles that produced similar effects in the observed afterglow.",
@@ -2258,7 +2259,7 @@
     "Tait Keller",
     "Qinan Wang"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2608.17242",
    "arxiv": "2608.17242",
    "abstract": "We report the discovery of AT 2020afjz (TSS2020a): the first hour-scale extragalactic transient discovered in optical wavelengths whose complete evolution -- from explosion onset to decay -- is temporally resolved, and the first such transient discovered by TESS. AT 2020afjz was identified as a $>10\u03c3$ detection in the pilot HiLaTS program run within the TESSELLATE Sky Survey, which blindly searches for transient phenomena in TESS data with the TESSELLATE pipeline. Through cross-matching with legacy imaging, we associate it with DES J042144.37$-$383311.3, a member of an interacting galaxy pair at $z_{\\rm phot}=0.67^{+0.07}_{-0.10}$. While AT 2020afjz is similar in duration and brightness to GRB afterglows, it exhibits a slow rise time of $\\sim1$ hr and lasts for only 2.4 hr above the half-max brightness; modeling the TESS light curve with VegasAfterglow finds that it is best described as either an on-axis \"dirty-fireball\" or off-axis orphan afterglow. Each of these rare classifications hinge upon a non-detection at gamma-ray energies, but as Fermi-GBM was Earth-occulted at the time of explosion, AT 2020afjz's gamma-quiet nature cannot be definitively confirmed. Regardless, AT 2020afjz demonstrates TESS's power to discover fast extragalactic transients, and heralds a new population awaiting discovery with TESSELLATE.",
@@ -2417,7 +2418,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae8a4b",
    "arxiv": "2606.10011",
-   "abstract": "In 2026 March, the Einstein Probe (EP) discovered its nearest ( z = 0.0343) Fast X-ray Transient (FXT), EP 260321a, the first EP FXT to provide a strong match to expectations for X-ray \u201cshock breakout\u201d (SBO) emission. Here, we present our multiwavelength follow-up campaign of EP 260321a and its broad-line Type Ic (Ic-BL) supernova (SN) counterpart, SN 2026gzf. We show that our radio follow-up extending over 5.8\u201354.5 days post-FXT rules out an on-axis jet counterpart of isotropic-equivalent kinetic energy E K \u2273 10 49 erg for circumburst densities n > 10 \u22122 cm \u22123 and assuming microphysical parameters \u03f5 e = \u03f5 B = 0.1. Our radio data also constrain a median mass-loss rate of M \u0307 \u2272 1.2 \u00d7 1 0 \u2212 5 M \u2299 yr \u2212 1 for a Wolf\u2013Rayet progenitor. In addition, we derive SN 2026gzf\u2019s properties, including 56 Ni mass, diffusion timescale, and expansion velocities, from our \u223cnightly cadence optical data and compare them with those of optically discovered Type Ic-BL SNe, finding that SN 2026gzf is well within the 90% confidence interval across all properties. We further fit SN 2026gzf\u2019s light curve and determine that combined emission from both interaction with CSM and 56 Ni radioactive decay provides the best fit with plausible model parameters. Finally, using the rate of Ic-BL SNe from the Zwicky Transient Facility Bright Transient Survey and assuming all Type Ic-BL SNe produce EP 260321a-like FXTs, we infer an expected rate of EP-detected SBOs of 4.4\u201316 yr \u22121 . This is inconsistent at the 90% confidence level with current EP detection rates, potentially indicating that most Type Ic-BL SNe produce less luminous X-ray SBO signals compared to EP 260321a.",
+   "abstract": "In 2026 March, the Einstein Probe (EP) discovered its nearest (z = 0.0343) Fast X-ray Transient (FXT), EP 260321a, the first EP FXT to provide a strong match to expectations for X-ray \u201cshock breakout\u201d (SBO) emission. Here, we present our multiwavelength follow-up campaign of EP 260321a and its broad-line Type Ic (Ic-BL) supernova (SN) counterpart, SN 2026gzf. We show that our radio follow-up extending over 5.8\u201354.5 days post-FXT rules out an on-axis jet counterpart of isotropic-equivalent kinetic energy E K \u2273 10 49 erg for circumburst densities n > 10 \u22122 cm \u22123 and assuming microphysical parameters \u03f5 e = \u03f5 B = 0.1. Our radio data also constrain a median mass-loss rate of M \u0307 \u2272 1.2 \u00d7 1 0 \u2212 5 M \u2299 yr \u2212 1 for a Wolf\u2013Rayet progenitor. In addition, we derive SN 2026gzf\u2019s properties, including 56 Ni mass, diffusion timescale, and expansion velocities, from our \u223cnightly cadence optical data and compare them with those of optically discovered Type Ic-BL SNe, finding that SN 2026gzf is well within the 90% confidence interval across all properties. We further fit SN 2026gzf\u2019s light curve and determine that combined emission from both interaction with CSM and 56 Ni radioactive decay provides the best fit with plausible model parameters. Finally, using the rate of Ic-BL SNe from the Zwicky Transient Facility Bright Transient Survey and assuming all Type Ic-BL SNe produce EP 260321a-like FXTs, we infer an expected rate of EP-detected SBOs of 4.4\u201316 yr \u22121. This is inconsistent at the 90% confidence level with current EP detection rates, potentially indicating that most Type Ic-BL SNe produce less luminous X-ray SBO signals compared to EP 260321a.",
    "institutes": [
     {
      "id": "047s2c258",
@@ -2741,7 +2742,7 @@
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae89a3",
    "arxiv": "2606.02032",
-   "abstract": "Using deep near-infrared and optical JWST and Hubble Space Telescope imaging, we identify a new host-galaxy candidate for the short GRB 061201 at an angular offset of \u223c2\u2033 from the optical afterglow, with a best-fit photometric redshift of z \u223c 1.2. We compare it with the prior putative host candidate at z = 0.111. The new candidate has a chance-coincidence probability of P cc = 0.18, above the classical 0.1 threshold but consistent with a physical association given the depth of the JWST imaging. In contrast, the lower P cc = 0.11 of the z = 0.111 galaxy is driven primarily by bright-tail statistics. A high-redshift origin is favored by three lines of evidence. First, although both scenarios satisfy the Amati ( E p,i \u2013 E iso ) relation, the beaming-corrected energy at z = 0.111 makes GRB 061201 an outlier in the Ghirlanda ( E p,i \u2013 E \u03b3 ) relation. Second, near-infrared data disfavor an AT2017gfo-like kilonova at z = 0.111. Third, afterglow modeling favors the high-redshift scenario, with the Akaike information criterion (AIC) for the z = 1.2 model lower than that for z = 0.111 by \u0394AIC = 16.35. Adopting the z \u223c 1.2 candidate as the host gives a physical offset of 16.4\u201316.9 kpc (substantially reduced from \u223c42 kpc implied under the low-redshift scenario) and a stellar age of \u223c2 Gyr, consistent with the general population of short gamma-ray bursts (sGRBs). Furthermore, a low-redshift origin implies a binary neutron-star merger rate of \u223c1400 Gpc \u22123 yr \u22121 , in tension with gravitational-wave constraints. We conclude that a moderately high-redshift host provides a more self-consistent physical framework for GRB 061201, demonstrating the capability of deep JWST imaging for historically hostless sGRBs.",
+   "abstract": "Using deep near-infrared and optical JWST and Hubble Space Telescope imaging, we identify a new host-galaxy candidate for the short GRB 061201 at an angular offset of \u223c2\u2033 from the optical afterglow, with a best-fit photometric redshift of z \u223c 1.2. We compare it with the prior putative host candidate at z = 0.111. The new candidate has a chance-coincidence probability of P cc = 0.18, above the classical 0.1 threshold but consistent with a physical association given the depth of the JWST imaging. In contrast, the lower P cc = 0.11 of the z = 0.111 galaxy is driven primarily by bright-tail statistics. A high-redshift origin is favored by three lines of evidence. First, although both scenarios satisfy the Amati (E p,i \u2013 E iso) relation, the beaming-corrected energy at z = 0.111 makes GRB 061201 an outlier in the Ghirlanda (E p,i \u2013 E \u03b3) relation. Second, near-infrared data disfavor an AT2017gfo-like kilonova at z = 0.111. Third, afterglow modeling favors the high-redshift scenario, with the Akaike information criterion (AIC) for the z = 1.2 model lower than that for z = 0.111 by \u0394AIC = 16.35. Adopting the z \u223c 1.2 candidate as the host gives a physical offset of 16.4\u201316.9 kpc (substantially reduced from \u223c42 kpc implied under the low-redshift scenario) and a stellar age of \u223c2 Gyr, consistent with the general population of short gamma-ray bursts (sGRBs). Furthermore, a low-redshift origin implies a binary neutron-star merger rate of \u223c1400 Gpc \u22123 yr \u22121, in tension with gravitational-wave constraints. We conclude that a moderately high-redshift host provides a more self-consistent physical framework for GRB 061201, demonstrating the capability of deep JWST imaging for historically hostless sGRBs.",
    "institutes": [
     {
      "id": "02eb4t121",
@@ -2848,7 +2849,7 @@
     "Keerthi Kunnumkai",
     "Konstantin L. Malanchev",
     "Mitra Maleki",
-    "Michael J. Moss",
+    "M. J. Moss",
     "Adam D. Myers",
     "Dheeraj R. Pasham",
     "C. Ries",
@@ -2861,7 +2862,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae84ba",
    "arxiv": "2606.09992",
-   "abstract": "The explosion of a star is first marked by the shock wave breaking out of the stellar surface, producing a burst of ultraviolet and X-ray radiation. These events are observationally rare, despite likely accompanying the majority of supernovae (SNe). Here, we report on our multiwavelength observing campaign of the closest Einstein Probe fast X-ray transient (FXT) EP260321a at z = 0.0344. The thermal ( kT = 130 eV) X-ray emission with peak luminosity of 1.0 \u00d7 10 45 erg s \u22121 points to a shock breakout origin. We demonstrate that EP260321a is accompanied by a broad-lined Type Ic supernova, SN 2026gzf. The supernova (SN) properties, including its spectral evolution, lightcurve evolution, and expansion velocities, are all typical of the energetic stripped-envelope SNe associated with gamma-ray bursts (GRBs). However, deep X-ray upper limits obtained with the Chandra X-ray Observatory do not detect an X-ray afterglow, and instead exclude the afterglow of known GRBs or FXTs. If the stellar explosion launched a successful relativistic jet, we require that it had both a low Lorentz factor of \u0393 0 < 30 and a kinetic energy of E kin < 10 49 erg for a stellar wind density of A * \u2273 1. We propose that EP260321a originated from a mildly relativistic, weak outflow that was choked by the progenitor star. This scenario is capable of naturally explaining its low X-ray luminosity and lack of prompt gamma-ray emission. EP260321a bridges the gap between SN 2008D and low-luminosity GRBs, suggesting a greater diversity in the physical parameters of stripped stars as they undergo terminal collapse.",
+   "abstract": "The explosion of a star is first marked by the shock wave breaking out of the stellar surface, producing a burst of ultraviolet and X-ray radiation. These events are observationally rare, despite likely accompanying the majority of supernovae (SNe). Here, we report on our multiwavelength observing campaign of the closest Einstein Probe fast X-ray transient (FXT) EP260321a at z = 0.0344. The thermal (kT = 130 eV) X-ray emission with peak luminosity of 1.0 \u00d7 10 45 erg s \u22121 points to a shock breakout origin. We demonstrate that EP260321a is accompanied by a broad-lined Type Ic supernova, SN 2026gzf. The supernova (SN) properties, including its spectral evolution, lightcurve evolution, and expansion velocities, are all typical of the energetic stripped-envelope SNe associated with gamma-ray bursts (GRBs). However, deep X-ray upper limits obtained with the Chandra X-ray Observatory do not detect an X-ray afterglow, and instead exclude the afterglow of known GRBs or FXTs. If the stellar explosion launched a successful relativistic jet, we require that it had both a low Lorentz factor of \u0393 0 < 30 and a kinetic energy of E kin < 10 49 erg for a stellar wind density of A * \u2273 1. We propose that EP260321a originated from a mildly relativistic, weak outflow that was choked by the progenitor star. This scenario is capable of naturally explaining its low X-ray luminosity and lack of prompt gamma-ray emission. EP260321a bridges the gap between SN 2008D and low-luminosity GRBs, suggesting a greater diversity in the physical parameters of stripped stars as they undergo terminal collapse.",
    "institutes": [
     {
      "id": "05x2bcf33",
@@ -3116,7 +3117,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae732c",
    "arxiv": "2607.11545",
-   "abstract": "We report the discovery of a peculiar optical transient, AT2019ijn, that occurred in the nuclear region of a dwarf galaxy at z = 0.2729 \u00b1 0.0001. It rises rapidly to peak at a luminosity of M g = \u221221.05 \u00b1 0.02 in 5.26 \u00b1 0.29 days, followed by a slow decline over more than a month, during which the optical emission has a persistently high blackbody temperature from T BB = 1.4 5 \u2212 0.13 + 0.16 to 1.5 9 \u2212 0.51 + 1.68 \u00d7 1 0 4 K. The radio emission is exceptional, peaking at 641 days after optical discovery with a high luminosity of (2.0 \u00b1 0.1) \u00d7 10 31 erg s \u22121 Hz \u22121 . The peak radio luminosity is at least two orders of magnitude brighter than known radio-bright fast blue optical transients and supernova explosions at similar epochs but comparable to jetted tidal disruption events. The luminous and long-lasting radio emission with a late-time peak can be explained by an off-axis relativistic jet with a viewing angle of 38 . 9 \u2212 6.1 + 7.0 \u00b0 . We discuss possible origins for AT2019ijn and favor a jetted tidal disruption event involving an intermediate-mass black hole of 1.3 2 \u2212 0.67 + 1.19 \u00d7 1 0 5 M \u2299 , although a jetted magnetar model cannot be fully ruled out. AT2019ijn represents a new class of relativistic optical transients that highlights the importance of radio surveys for discovering off-axis jetted events.",
+   "abstract": "We report the discovery of a peculiar optical transient, AT2019ijn, that occurred in the nuclear region of a dwarf galaxy at z = 0.2729 \u00b1 0.0001. It rises rapidly to peak at a luminosity of M g = \u221221.05 \u00b1 0.02 in 5.26 \u00b1 0.29 days, followed by a slow decline over more than a month, during which the optical emission has a persistently high blackbody temperature from T BB = 1.4 5 \u2212 0.13 + 0.16 to 1.5 9 \u2212 0.51 + 1.68 \u00d7 1 0 4 K. The radio emission is exceptional, peaking at 641 days after optical discovery with a high luminosity of (2.0 \u00b1 0.1) \u00d7 10 31 erg s \u22121 Hz \u22121. The peak radio luminosity is at least two orders of magnitude brighter than known radio-bright fast blue optical transients and supernova explosions at similar epochs but comparable to jetted tidal disruption events. The luminous and long-lasting radio emission with a late-time peak can be explained by an off-axis relativistic jet with a viewing angle of 38. 9 \u2212 6.1 + 7.0 \u00b0. We discuss possible origins for AT2019ijn and favor a jetted tidal disruption event involving an intermediate-mass black hole of 1.3 2 \u2212 0.67 + 1.19 \u00d7 1 0 5 M \u2299, although a jetted magnetar model cannot be fully ruled out. AT2019ijn represents a new class of relativistic optical transients that highlights the importance of radio surveys for discovering off-axis jetted events.",
    "institutes": [
     {
      "id": "I4472751",
@@ -3275,7 +3276,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae796d",
    "arxiv": "2605.16495",
-   "abstract": "We present late-time ( \u03b4t > 3000 days) optical (Keck), X-ray (Chandra and the Nuclear Spectroscopic Telescope Array), and radio (the Very Large Area, the Atacama Large Millimeter/submillimeter Array, and the Upgraded Giant Metrewave Radio Telescope) observations of the Type Ic-BL (SN Ic-BL) SN 2012ap. Previous studies of this supernova (SN) have suggested that it stands out as a key example of a weak engine-driven explosion due to the lack of gamma-ray burst (GRB) detection and mildly relativistic ejecta. Recently, radio sky surveys revealed the rebrightening of the radio emission from this SN, highlighting the possibilities of a density enhancement at large radii or the existence of an off-axis relativistic jet. While the late-time optical spectra do not exhibit the broad emission lines seen in other interacting supernovae (SNe), our analysis of the broadband radio and X-ray emission implies that both scenarios are plausible. If a density enhancement is responsible for the radio rebrightening, it has to result from a change in the mass-loss rate and/or wind velocity, possibly due to the transition of the progenitor from a red supergiant to a Wolf\u2013Rayet star. If the late-time radio component is a result of an off-axis relativistic jet, we find that an energetic narrow jet viewed at \u03b8 obs \u2265 80\u00b0 is needed. In this scenario, SN 2012ap is not a result of a weak engine-driven explosion, and instead, it is similar to other GRBs. However, radio rebrightenings of SN Ic-BL are not enough on their own to determine the existence of off-axis jets, and our planned Very Long Baseline Array observation will help reveal the true nature of this SN.",
+   "abstract": "We present late-time (\u03b4t > 3000 days) optical (Keck), X-ray (Chandra and the Nuclear Spectroscopic Telescope Array), and radio (the Very Large Area, the Atacama Large Millimeter/submillimeter Array, and the Upgraded Giant Metrewave Radio Telescope) observations of the Type Ic-BL (SN Ic-BL) SN 2012ap. Previous studies of this supernova (SN) have suggested that it stands out as a key example of a weak engine-driven explosion due to the lack of gamma-ray burst (GRB) detection and mildly relativistic ejecta. Recently, radio sky surveys revealed the rebrightening of the radio emission from this SN, highlighting the possibilities of a density enhancement at large radii or the existence of an off-axis relativistic jet. While the late-time optical spectra do not exhibit the broad emission lines seen in other interacting supernovae (SNe), our analysis of the broadband radio and X-ray emission implies that both scenarios are plausible. If a density enhancement is responsible for the radio rebrightening, it has to result from a change in the mass-loss rate and/or wind velocity, possibly due to the transition of the progenitor from a red supergiant to a Wolf\u2013Rayet star. If the late-time radio component is a result of an off-axis relativistic jet, we find that an energetic narrow jet viewed at \u03b8 obs \u2265 80\u00b0 is needed. In this scenario, SN 2012ap is not a result of a weak engine-driven explosion, and instead, it is similar to other GRBs. However, radio rebrightenings of SN Ic-BL are not enough on their own to determine the existence of off-axis jets, and our planned Very Long Baseline Array observation will help reveal the true nature of this SN.",
    "institutes": [
     {
      "id": "01an7q238",
@@ -3618,7 +3619,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae6a8f",
    "arxiv": "2602.01073",
-   "abstract": "The peculiar gamma-ray burst GRB 250702B is the longest event ever observed, lasting about 1 day and exhibiting four prompt-emission flares of \u223c100 s with irregular recurrence intervals of at least 1 hr. To explain this hierarchy of timescales, we consider a scenario in which a stellar object undergoes repeated partial tidal disruptions by a black hole (BH). We find that if a white dwarf (WD) is on a highly eccentric orbit ( e \u2248 0.97) around an intermediate-mass BH with M BH \u2272 10 6 M \u2299 and a = 60 R \u2299 M BH / 1 0 6 M \u2299 1 / 3 , the observed properties of GRB 250702B can be reproduced. In this framework, the duration of each flare is determined by the viscous accretion timescale of material stripped near pericenter, with a typical mass \u0394 M \u2248 2 \u00d7 10 \u22122 M \u2299 . The minimum recurrence time corresponds to the orbital period, while the total activity period is set by the secular orbital evolution timescale, leading to the complete disruption of the WD. Furthermore, if M BH \u2273 10 5 M \u2299 and the orbit has a minimum polar angle relative to the BH equatorial plane of \u03b8 min \u2273 0.12 rad , relativistic frame dragging induces \u22730.1 rad precession of the orbital angular momentum between successive pericenter passages, comparable to a typical gamma-ray burst jet half-opening angle, resulting in intermittent alignment with the observer and irregular flare spacing. The WD experiences \u224840 jet-launch episodes before complete disruption, but only four are expected to be observed on-axis. The remaining off-axis jets become visible at late times, enhancing the radio afterglow by about an order of magnitude, providing a testable prediction of this scenario.",
+   "abstract": "The peculiar gamma-ray burst GRB 250702B is the longest event ever observed, lasting about 1 day and exhibiting four prompt-emission flares of \u223c100 s with irregular recurrence intervals of at least 1 hr. To explain this hierarchy of timescales, we consider a scenario in which a stellar object undergoes repeated partial tidal disruptions by a black hole (BH). We find that if a white dwarf (WD) is on a highly eccentric orbit (e \u2248 0.97) around an intermediate-mass BH with M BH \u2272 10 6 M \u2299 and a = 60 R \u2299 M BH / 1 0 6 M \u2299 1 / 3, the observed properties of GRB 250702B can be reproduced. In this framework, the duration of each flare is determined by the viscous accretion timescale of material stripped near pericenter, with a typical mass \u0394 M \u2248 2 \u00d7 10 \u22122 M \u2299. The minimum recurrence time corresponds to the orbital period, while the total activity period is set by the secular orbital evolution timescale, leading to the complete disruption of the WD. Furthermore, if M BH \u2273 10 5 M \u2299 and the orbit has a minimum polar angle relative to the BH equatorial plane of \u03b8 min \u2273 0.12 rad, relativistic frame dragging induces \u22730.1 rad precession of the orbital angular momentum between successive pericenter passages, comparable to a typical gamma-ray burst jet half-opening angle, resulting in intermittent alignment with the observer and irregular flare spacing. The WD experiences \u224840 jet-launch episodes before complete disruption, but only four are expected to be observed on-axis. The remaining off-axis jets become visible at late times, enhancing the radio afterglow by about an order of magnitude, providing a testable prediction of this scenario.",
    "institutes": [
     {
      "id": "01dq60k83",
@@ -3904,6 +3905,8 @@
    ]
   },
   {
+   "figures": [],
+   "usage": "unverified",
    "key": "W7237370600",
    "title": "VegasAfterglow: High-performance framework for gamma-ray burst afterglows",
    "year": 2026,
@@ -3922,9 +3925,7 @@
    "co_institutes": [],
    "sources": [
     "openalex:fulltext"
-   ],
-   "figures": [],
-   "usage": "unverified"
+   ]
   },
   {
    "figures": [],
@@ -4137,7 +4138,7 @@
     "Ernazar B. Abdikamalov",
     "Paz Beniamini"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2603.27225",
    "arxiv": "2603.27225",
    "abstract": "Two-component jets are frequently invoked to explain complex features in gamma-ray burst (GRB) afterglows, such as late-time rebrightening and chromatic breaks. While many studies fit these models to individual events, a systematic exploration mapping the broader parameter space, particularly the reverse shock contribution, is currently lacking. To address this, we present a comprehensive systematic analysis of two-component jet signatures using numerical modeling with the VegasAfterglow code. Our modeling shows that observable rebrightenings in the forward shock require the wing to carry substantially more energy, while for the reverse shock the energies can be comparable. Because the two components can occupy different spectral regimes, spectral breaks may arise when the wing emission overtakes the core. When the wing's initial velocity is high, relativistic beaming can render its emission invisible to the on-axis observer. As the flow decelerates, the resulting debeaming produces a steeper rise in the observed emission, reaching temporal slopes as steep as about $4.5$ and peaking shortly after the core jet break. In this case, the wing masks the core's break, leaving only a single late-time break. Slower wings that are not initially beamed away do not obscure the core, allowing the observer to see two distinct jet breaks. At late times, the decaying post-jet-break slopes are unaffected and limited to temporal slopes of about $-p$. Additionally, the forward shock dominates the emission across most of the parameter space, while the reverse shock contributes noticeably only under conditions of high magnetization and long engine durations.",
@@ -4198,7 +4199,7 @@
     "Y. -P. Yang",
     "T. An",
     "Y.-L. Qiu",
-    "L. P. Xin",
+    "Li-Ping Xin",
     "W. -X. Li",
     "R. -Y. Liu",
     "X. -F. Wu",
@@ -4215,11 +4216,11 @@
     "C. -H. Bai",
     "Antonio Martin-Carrillo",
     "H. P. Cheng",
-    "J. A. Chacon Chavez",
+    "Jennifer Alexandra Chacon Chavez",
     "Y. Chen",
     "G. W. Du",
     "Joyce N. D. van Dalen",
-    "A. Esamdin",
+    "Ali Esamdin",
     "Y. -Z. Fan",
     "X. Gao",
     "F. Harrison",
@@ -4237,7 +4238,7 @@
     "Daniele Bj\u00f8rn Malesani",
     "H. -W. Pan",
     "A. Rodriguez",
-    "A. Rossi",
+    "Andrea Rossi",
     "Daniel Mata S\u00e1nchez",
     "J. S\u00e1nchez-Sierras",
     "X. -J. Sun",
@@ -4255,7 +4256,7 @@
     "Y. Joseph Zhang",
     "Z. -H. Zhu"
    ],
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "doi": "10.48550/arxiv.2603.26213",
    "arxiv": "2603.26213",
    "abstract": "The collapse of massive stars drives explosions that power relativistic fireballs. If only a small amount of matter is entrained, such clean fireballs can expand with Lorentz factors $\u0393> 100$, accounting for gamma-ray bursts (GRBs). It has been hypothesized that energetic explosions with more baryon contamination, dubbed ``dirty fireballs'', may exist in nature, but they have not been observed. Here we report the observation of an extragalactic fast X-ray transient, EP241113a, detected by Einstein Probe. Compared to GRBs, it has a similar isotropic energy of $1.4\\times 10^{51}$ erg, but significantly lower spectral peak energy. Theoretical modeling of its early X-ray afterglow suggests a relativistic jet with a low Lorentz factor of $\u0393\\sim 20$ aligned close to the line-of-sight, signifying the prototype of a dirty fireball.",
@@ -4678,7 +4679,7 @@
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae469e",
    "arxiv": "2602.21516",
-   "abstract": "GRB 250221A is a short gamma-ray burst (GRB) at redshift z = 0.768, with a duration of 1.8 s and no extended emission in either Swift/Burst Alert Telescope or Konus-Wind bands. A remarkable rebrightening feature in both optical and X-ray bands was observed at \u223c0.6 days after the burst trigger, but no supernova or kilonova signature was detected. The burst properties and empirical correlations or distributions (e.g., duration, spectral hardness, location in the Amati correlation, \u03b5 value, f eff parameter, and physical offset) favor a compact binary merger origin. However, a dense circumburst medium with n \u223c 80 cm \u22123 , obtained by adopting the energy injection into a jet to interpret the late-time rebrightening, is inconsistent with the compact binary merger origin. In this paper, we propose a two-component jet model to explain the multiwavelength afterglow observations of GRB 250221A, in which the relativistic narrow jet ( \u03b8 c \u223c 3 . \u00b0 8 ) produces the prompt and the early decay afterglow emission, while the mildly relativistic wide jet ( \u03b8 w \u223c 4 . \u00b0 4 ) dominates at later times, resulting in the observed rebrightening feature. If this is the case, one can obtain a lower medium density with n \u223c 0.72 cm \u22123 , which is a little bit higher than that of short GRBs in merger environments, but falls into the reasonable and acceptable range. Finally, a possible kilonova emission is also discussed within the scenario of compact star merger origin of GRB 250221A.",
+   "abstract": "GRB 250221A is a short gamma-ray burst (GRB) at redshift z = 0.768, with a duration of 1.8 s and no extended emission in either Swift/Burst Alert Telescope or Konus-Wind bands. A remarkable rebrightening feature in both optical and X-ray bands was observed at \u223c0.6 days after the burst trigger, but no supernova or kilonova signature was detected. The burst properties and empirical correlations or distributions (e.g., duration, spectral hardness, location in the Amati correlation, \u03b5 value, f eff parameter, and physical offset) favor a compact binary merger origin. However, a dense circumburst medium with n \u223c 80 cm \u22123, obtained by adopting the energy injection into a jet to interpret the late-time rebrightening, is inconsistent with the compact binary merger origin. In this paper, we propose a two-component jet model to explain the multiwavelength afterglow observations of GRB 250221A, in which the relativistic narrow jet (\u03b8 c \u223c 3. \u00b0 8) produces the prompt and the early decay afterglow emission, while the mildly relativistic wide jet (\u03b8 w \u223c 4. \u00b0 4) dominates at later times, resulting in the observed rebrightening feature. If this is the case, one can obtain a lower medium density with n \u223c 0.72 cm \u22123, which is a little bit higher than that of short GRBs in merger environments, but falls into the reasonable and acceptable range. Finally, a possible kilonova emission is also discussed within the scenario of compact star merger origin of GRB 250221A.",
    "institutes": [
     {
      "id": "02c9qn167",
@@ -4770,7 +4771,7 @@
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae29b5",
    "arxiv": "2512.07233",
-   "abstract": "EP241217a is an X-ray transient detected by the Einstein Probe lasting for about 100 s and without accompanying \u03b3 -ray detection. The optical spectroscopy reveals the redshift of EP241217a is 4.59. By combining the \u03b3 -ray upper limit provided by GECAM-C, there is a considerable possibility that EP241217a is a typical type II gamma-ray burst, but it is fainter than the detection threshold of any available \u03b3 -ray monitors (i.e., E \u03b3 ,iso \u2272 10 53 erg). The X-ray light curve exhibits a plateau lasting for \u223c5 \u00d7 10 4 s. However, the joint analysis with optical data suggests the presence of an achromatic bump peaking at \u223c3 \u00d7 10 4 s after the trigger, indicating the actual duration of the X-ray plateau may be significantly shorter than it appears. To interpret the achromatic bump, we adopt the scenario of a mildly relativistic jet coasting in a wind-like medium and encountering a rapid density enhancement of the circumburst medium, which is likely induced by the interaction of the progenitor\u2019s stellar wind and the interstellar medium. However, this model cannot fully explain observed data, and some issues do exist, e.g., the observed spectrum is harder than the model prediction. Consequently, we conclude that the scenario of a mildly relativistic jet coasting in the wind-like medium cannot explain all observed features of EP241217a. In addition, some alternative models commonly invoked to explain X-ray plateaus are discussed, but there are more or less issues when they were applied to EP241217a. Therefore, further theoretical modeling is encouraged to explore the origin of EP241217a.",
+   "abstract": "EP241217a is an X-ray transient detected by the Einstein Probe lasting for about 100 s and without accompanying \u03b3 -ray detection. The optical spectroscopy reveals the redshift of EP241217a is 4.59. By combining the \u03b3 -ray upper limit provided by GECAM-C, there is a considerable possibility that EP241217a is a typical type II gamma-ray burst, but it is fainter than the detection threshold of any available \u03b3 -ray monitors (i.e., E \u03b3,iso \u2272 10 53 erg). The X-ray light curve exhibits a plateau lasting for \u223c5 \u00d7 10 4 s. However, the joint analysis with optical data suggests the presence of an achromatic bump peaking at \u223c3 \u00d7 10 4 s after the trigger, indicating the actual duration of the X-ray plateau may be significantly shorter than it appears. To interpret the achromatic bump, we adopt the scenario of a mildly relativistic jet coasting in a wind-like medium and encountering a rapid density enhancement of the circumburst medium, which is likely induced by the interaction of the progenitor\u2019s stellar wind and the interstellar medium. However, this model cannot fully explain observed data, and some issues do exist, e.g., the observed spectrum is harder than the model prediction. Consequently, we conclude that the scenario of a mildly relativistic jet coasting in the wind-like medium cannot explain all observed features of EP241217a. In addition, some alternative models commonly invoked to explain X-ray plateaus are discussed, but there are more or less issues when they were applied to EP241217a. Therefore, further theoretical modeling is encouraged to explore the origin of EP241217a.",
    "institutes": [
     {
      "id": "I2802340896",
@@ -5017,7 +5018,7 @@
     "William H. Lee",
     "Soomin Jeong",
     "C. P\u00e9rez del Pulgar",
-    "Ignacio Olivares",
+    "Ignacio E. Olivares",
     "Il H. Park",
     "Ignacio P\u00e9rez-Garc\u00eda",
     "S. Razzaque",
@@ -5036,7 +5037,7 @@
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae2794",
    "arxiv": "2412.18152",
-   "abstract": "Robotic telescope networks play an important role in capturing early and bright optical afterglows, providing critical insights into the energetics and emission mechanisms of GRBs. In this study, we analyze GRB 230204B, an exceptionally energetic and multipulsed long GRB, detected by the Fermi Gamma-ray Burst Monitor and MAXI detectors, with an isotropic equivalent gamma-ray energy exceeding 10 54 erg. Time-resolved spectral analysis reveals a transition in the prompt emission from hard (sub-photospheric-dominated) spectra during early pulses to softer (synchrotron-radiation-dominated) spectra in later pulses, indicative of a hybrid jet composition. We report the discovery and characterization of the optical afterglow using the Mobile Astronomical System of Telescope-Robots (MASTER) and Burst Observer and Optical Transient Exploring System (BOOTES) robotic telescope networks, which enabled rapid follow-up observations starting at \u223c1.3 ks post-burst. The optical luminosity at this time was exceptionally high, surpassing that of many other optically bright GRBs, such as GRB 990123 and GRB 080319B. This places the burst among the most luminous optical GRBs observed to date. Long-term radio observations extending to 335 days post-burst were conducted with the Australia Telescope Compact Array. Multiwavelength modeling, incorporating data from MASTER, BOOTES, Devasthal Optical Telescope, Swift/XRT, and radio observations, was conducted using an external interstellar medium (ISM) forward-shock top-hat jet model with afterglowpy . The results reveal a narrow and highly collimated jet with a circumburst density of n 0 \u223c 28.12 cm \u22123 , kinetic energy E K \u223c 4.18 \u00d7 10 55 erg, and a relatively low value of \u03f5 B = 2.14 \u00d7 10 \u22126 , indicating shock-compression of the magnetic field in the surrounding ISM. We constrained a low radiative efficiency of \u223c4.3%. This study highlights the indispensable contribution of robotic networks to early afterglow observations and advances our understanding of GRB 230204B unique characteristics and underlying jet physics.",
+   "abstract": "Robotic telescope networks play an important role in capturing early and bright optical afterglows, providing critical insights into the energetics and emission mechanisms of GRBs. In this study, we analyze GRB 230204B, an exceptionally energetic and multipulsed long GRB, detected by the Fermi Gamma-ray Burst Monitor and MAXI detectors, with an isotropic equivalent gamma-ray energy exceeding 10 54 erg. Time-resolved spectral analysis reveals a transition in the prompt emission from hard (sub-photospheric-dominated) spectra during early pulses to softer (synchrotron-radiation-dominated) spectra in later pulses, indicative of a hybrid jet composition. We report the discovery and characterization of the optical afterglow using the Mobile Astronomical System of Telescope-Robots (MASTER) and Burst Observer and Optical Transient Exploring System (BOOTES) robotic telescope networks, which enabled rapid follow-up observations starting at \u223c1.3 ks post-burst. The optical luminosity at this time was exceptionally high, surpassing that of many other optically bright GRBs, such as GRB 990123 and GRB 080319B. This places the burst among the most luminous optical GRBs observed to date. Long-term radio observations extending to 335 days post-burst were conducted with the Australia Telescope Compact Array. Multiwavelength modeling, incorporating data from MASTER, BOOTES, Devasthal Optical Telescope, Swift/XRT, and radio observations, was conducted using an external interstellar medium (ISM) forward-shock top-hat jet model with afterglowpy. The results reveal a narrow and highly collimated jet with a circumburst density of n 0 \u223c 28.12 cm \u22123, kinetic energy E K \u223c 4.18 \u00d7 10 55 erg, and a relatively low value of \u03f5 B = 2.14 \u00d7 10 \u22126, indicating shock-compression of the magnetic field in the surrounding ISM. We constrained a low radiative efficiency of \u223c4.3%. This study highlights the indispensable contribution of robotic networks to early afterglow observations and advances our understanding of GRB 230204B unique characteristics and underlying jet physics.",
    "institutes": [
     {
      "id": "0171mag52",
@@ -5888,7 +5889,7 @@
    "date": "2025-12-01",
    "type": "article",
    "authors": [
-    "H. Koehn",
+    "Hauke Koehn",
     "Thibeau Wouters",
     "P. T. H. Pang",
     "Mattia Bulla",
@@ -5899,7 +5900,7 @@
    "journal": "Astronomy and Astrophysics",
    "doi": "10.1051/0004-6361/202556626",
    "arxiv": "2507.13807",
-   "abstract": "Gamma-ray burst (GRB) afterglows and kilonovae (KNe) are electromagnetic transients that can accompany binary neutron star (BNS) mergers. Therefore, studying their emission processes is of general interest for constraining cosmological parameters or the behavior of ultra-dense matter. One common method to analyze electromagnetic data from BNS mergers is to sample a Bayesian posterior over the parameters of a physical model for the transient. However, sampling the posterior is computationally costly and because of the many likelihood evaluations required in this process, detailed models are too expensive to be used directly in Bayesian inference. In this paper, we address the problem by introducing FIESTA , a PYTHON package to train machine learning (ML) surrogates for GRB afterglow and kilonova models that have the capacity to accelerate likelihood evaluations. Specifically, we introduce extensive ML surrogates for the state-of-the-art GRB afterglow models AFTERGLOWPY and PYBLASTAFTERGLOW , along with a new surrogate for KN emission based on the POSSIS code. Our surrogates enable evaluation of the light-curve posterior within minutes. We also provide built-in posterior sampling capabilities in FIESTA that rely on the FLOWMC package, which efficiently scale to higher dimensions when adding up to tens of nuisance sampling parameters. Because of its use of the JAX framework, FIESTA also allows for GPU acceleration during both surrogate training and posterior sampling. We applied our framework to reanalyze AT2017gfo/GRB170817A and GRB211211A with our surrogates, thus employing the new PYBLASTAFTERGLOW model for the first time in Bayesian inference.",
+   "abstract": "Gamma-ray burst (GRB) afterglows and kilonovae (KNe) are electromagnetic transients that can accompany binary neutron star (BNS) mergers. Therefore, studying their emission processes is of general interest for constraining cosmological parameters or the behavior of ultra-dense matter. One common method to analyze electromagnetic data from BNS mergers is to sample a Bayesian posterior over the parameters of a physical model for the transient. However, sampling the posterior is computationally costly and because of the many likelihood evaluations required in this process, detailed models are too expensive to be used directly in Bayesian inference. In this paper, we address the problem by introducing FIESTA, a PYTHON package to train machine learning (ML) surrogates for GRB afterglow and kilonova models that have the capacity to accelerate likelihood evaluations. Specifically, we introduce extensive ML surrogates for the state-of-the-art GRB afterglow models AFTERGLOWPY and PYBLASTAFTERGLOW, along with a new surrogate for KN emission based on the POSSIS code. Our surrogates enable evaluation of the light-curve posterior within minutes. We also provide built-in posterior sampling capabilities in FIESTA that rely on the FLOWMC package, which efficiently scale to higher dimensions when adding up to tens of nuisance sampling parameters. Because of its use of the JAX framework, FIESTA also allows for GPU acceleration during both surrogate training and posterior sampling. We applied our framework to reanalyze AT2017gfo/GRB170817A and GRB211211A with our surrogates, thus employing the new PYBLASTAFTERGLOW model for the first time in Bayesian inference.",
    "institutes": [
     {
      "id": "03bnmw459",
@@ -6054,7 +6055,7 @@
    "journal": "The Astrophysical Journal Letters",
    "doi": "10.3847/2041-8213/ae1d67",
    "arxiv": "2509.22784",
-   "abstract": "GRB 250702B was the longest gamma-ray burst ever detected, with a duration that challenges standard collapsar models and suggests an exotic progenitor. We collected a rich set of optical and infrared follow-up observations of its rapidly fading afterglow using a suite of telescopes including the W. M. Keck Observatory, the Gemini telescopes, the Magellan Baade Telescope, the Victor M. Blanco 4 m telescope, and the Fraunhofer Telescope at Wendelstein Observatory. Our analysis reveals that the afterglow emission is well described by forward shock emission from a highly obscured relativistic jet. Deep photometric observations of the host galaxy reveal a massive (10 10.66 M \u2299 ), dusty, and extremely asymmetric system that is consistent with two galaxies undergoing a major merger. The galactocentric offset, host galaxy properties, and jet characteristics disfavor a jetted tidal disruption event (TDE) around a supermassive black hole but do not definitively distinguish between competing progenitor scenarios. We find that the afterglow and host are consistent with a range of progenitors, including an atypical collapsar, a merger between a helium star and a stellar-mass black hole, the disruption of a star by a stellar-mass compact object (micro-TDE), and the tidal disruption of a star by an off-nuclear intermediate-mass black hole.",
+   "abstract": "GRB 250702B was the longest gamma-ray burst ever detected, with a duration that challenges standard collapsar models and suggests an exotic progenitor. We collected a rich set of optical and infrared follow-up observations of its rapidly fading afterglow using a suite of telescopes including the W. M. Keck Observatory, the Gemini telescopes, the Magellan Baade Telescope, the Victor M. Blanco 4 m telescope, and the Fraunhofer Telescope at Wendelstein Observatory. Our analysis reveals that the afterglow emission is well described by forward shock emission from a highly obscured relativistic jet. Deep photometric observations of the host galaxy reveal a massive (10 10.66 M \u2299), dusty, and extremely asymmetric system that is consistent with two galaxies undergoing a major merger. The galactocentric offset, host galaxy properties, and jet characteristics disfavor a jetted tidal disruption event (TDE) around a supermassive black hole but do not definitively distinguish between competing progenitor scenarios. We find that the afterglow and host are consistent with a range of progenitors, including an atypical collapsar, a merger between a helium star and a stellar-mass black hole, the disruption of a star by a stellar-mass compact object (micro-TDE), and the tidal disruption of a star by an off-nuclear intermediate-mass black hole.",
    "institutes": [
     {
      "id": "0130frc33",
