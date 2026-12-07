@@ -3145,5 +3145,38 @@
   "lng": 116.39723,
   "homepage": "https://www.cas.cn",
   "logo": "https://www.google.com/s2/favicons?domain=cas.cn&sz=64"
+ },
+ "I4210128006": {
+  "id": "I4210128006",
+  "name": "Osservatorio Astronomico di Palermo",
+  "ror": "https://ror.org/02txwfx92",
+  "country": "Italy",
+  "city": "Palermo",
+  "lat": 38.111507415771484,
+  "lng": 13.35325813293457,
+  "homepage": "http://www.astropa.inaf.it/NuovoSito/Home/EnglishHome.html",
+  "logo": "https://www.google.com/s2/favicons?domain=astropa.inaf.it&sz=64"
+ },
+ "I205640436": {
+  "id": "I205640436",
+  "name": "Curtin University",
+  "ror": "https://ror.org/02n415q13",
+  "country": "Australia",
+  "city": "Perth",
+  "lat": -31.95224,
+  "lng": 115.8614,
+  "homepage": "https://www.curtin.edu.au",
+  "logo": "https://www.google.com/s2/favicons?domain=curtin.edu.au&sz=64"
+ },
+ "I4210160376": {
+  "id": "I4210160376",
+  "name": "International Centre for Radio Astronomy Research",
+  "ror": "https://ror.org/05sd1pp77",
+  "country": "Australia",
+  "city": "Crawley",
+  "lat": -31.98418,
+  "lng": 115.81603,
+  "homepage": "https://www.icrar.org",
+  "logo": "https://www.google.com/s2/favicons?domain=icrar.org&sz=64"
  }
 }

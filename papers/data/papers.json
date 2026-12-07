@@ -1,6 +1,48 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "papers": [
+  {
+   "figures": [
+    {
+     "file": "figures/W7147014040_0.png",
+     "caption": "Schematic illustration of a two-component jet structure and the associated forward\u2013reverse shock pairs formed in both the jet core and the wing. The top panel depicts the case of a fast wing, in which the emission is relativistically beamed away from an on-axis observer. The bottom panel shows the case of a slower wing, where the wing emission lies within the observer\u2019s beaming cone and is therefore detectable. The \u2026",
+     "matched": false
+    }
+   ],
+   "usage": "used",
+   "key": "W7147014040",
+   "title": "Systematic study of afterglow emission from forward and reverse shocks in two-component GRB jets",
+   "year": 2026,
+   "date": "2026-11-30",
+   "type": "article",
+   "authors": [
+    "Olzhas Mukazhanov",
+    "Ernazar B. Abdikamalov",
+    "Paz Beniamini"
+   ],
+   "journal": "Physical review. D/Physical review. D.",
+   "doi": "10.1103/1ykd-yjwf",
+   "arxiv": "2603.27225",
+   "abstract": "Two-component jets are frequently invoked to explain complex features in gamma-ray burst (GRB) afterglows, such as late-time rebrightening and chromatic breaks. While many studies fit these models to individual events, a systematic exploration mapping the broader parameter space, particularly the reverse shock contribution, is currently lacking. We present such an exploration using the VegasAfterglow code, considering both constant-density and wind-like environments and both thin- and thick-shell regimes. We focus on on-axis observers and demonstrate that our results are also applicable to observers located within the jet core. In most of our models, the early emission is dominated by the forward shock of the narrow core. The wing contributes later, and whether it produces a distinct rebrightening or merely extends the shallow decay phase is set primarily by the ratio of the energies of the two components. A visible rebrightening in the forward shock requires the wing\u2019s isotropic-equivalent energy to exceed the core\u2019s. In the reverse shock, the rapid decay of the core emission allows a distinct bump to emerge even when the wing and core energies are comparable. Because the two components carry different energies, a given observing band can lie in different segments of their respective synchrotron spectra. Consequently, the wing\u2019s emergence can be accompanied by a change in spectral index. When the wing\u2019s initial Lorentz factor exceeds $1/\\theta_{\\rm n}$ , where $\\theta_{\\rm n}$ is the angular size of the jet core, its emission is initially beamed away from an on-axis observer. As the flow decelerates it comes into view, and the debeaming produces a steep rise with temporal slopes as steep as about 4.5 . This rise peaks shortly after the core jet break, masking it and leaving only the wing\u2019s late-time break observable. Conversely, slower wings are visible from the start and rise more gradually. Because their emission does not overtake the core near its jet break, the core\u2019s break remains observable, followed by a second break when the wing itself decelerates. This yields a distinct double-break morphology. Regardless of the wing\u2019s initial Lorentz factor, the final post-jet-break decay is unaffected by the wing\u2019s emergence, and its slope remains shallower than \u2212 p in the absence of lateral spreading. Ultimately, the forward shock dominates the total flux across most of the parameter space. The reverse shock becomes competitive only when it is much more strongly magnetized than the forward shock. The required contrast is lower for thick shells, where the engine duration mainly sets the epoch of the reverse-shock peak.",
+   "institutes": [
+    {
+     "id": "052bx8q98",
+     "name": "Nazarbayev University",
+     "ror": "https://ror.org/052bx8q98",
+     "country": "Kazakhstan",
+     "city": "Astana",
+     "lat": 51.1801,
+     "lng": 71.44598,
+     "homepage": "https://nu.edu.kz/",
+     "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64"
+    }
+   ],
+   "co_institutes": [],
+   "sources": [
+    "openalex:cites",
+    "openalex:fulltext"
+   ]
+  },
   {
    "figures": [],
    "usage": "unverified",
@@ -280,7 +322,7 @@
     "Alberto J. Castro-Tirado",
     "Hendrik van Eerten",
     "Simone Dichiara",
-    "Vincenzo Galluzzi",
+    "V. Galluzzi",
     "Narjes Shahamat",
     "I. Agudo",
     "Jes\u00fas Aceituno",
@@ -293,7 +335,7 @@
     "D. Hiriart",
     "Y. D. Hu",
     "Martin Jel\u00ednek",
-    "Alexander Kutyrev",
+    "Alexander S. Kutyrev",
     "Al\u017eb\u011bta Male\u0148\u00e0kov\u00e0",
     "Filip Novotn\u00fd",
     "Ignacio P\u00e9rez-Garc\u00eda",
@@ -1248,7 +1290,7 @@
     "Frederic Piron",
     "R Salvaterra",
     "S. Schanne",
-    "J. Sollerman",
+    "Jesper Sollerman",
     "Nial R. Tanvir",
     "Z. Vidadi",
     "P. Wang",
@@ -1791,7 +1833,7 @@
     "Collin T. Christy",
     "Anders Jerkstrand",
     "K. Azalee Bostroem",
-    "Jennifer E. Andrews",
+    "J. E. Andrews",
     "K. D. Alexander",
     "Yize Dong",
     "Carl Fields",
@@ -2384,7 +2426,7 @@
     "Anya E. Nugent",
     "Daniel A. Perley",
     "Genevieve Schroeder",
-    "Shreya Anand",
+    "Shreya G. Anand",
     "Tom\u00e1s Ahumada",
     "Igor Andreoni",
     "Aleksandra Bochenek",
@@ -3697,7 +3739,7 @@
     "A. J. Levan",
     "Nikhil Sarin",
     "Agnes P. C. van Hoof",
-    "L. Izzo",
+    "Luca Izzo",
     "Daniele Bj\u00f8rn Malesani",
     "Andrew S. Fruchter",
     "Jens Hjorth",
@@ -3718,7 +3760,7 @@
    "journal": "Research Square",
    "doi": "10.21203/rs.3.rs-9506415/v1",
    "arxiv": null,
-   "abstract": "Gamma-ray bursts (GRBs) and superluminous supernovae (SLSNe) are the most energetic explosions known in nature. Both arise from the collapse of massive stars in low metallicity environments [1\u20134], and are likely driven to their extreme energetics by a black hole [5] or neutron star central engine [6, 7]. Their excep- tional brightness has enabled us to probe stellar death from the nearby to very distant Universe [8, 9]. However, the relationship, if any, between these two extreme populations has been unclear. Here we report observations with the James Webb Space Telescope (JWST) and Hubble Space Telescope (HST) that uncover a superluminous supernova (SLSN) following a GRB (GRB 230818A) at z = 2.375. The supernova (SN) reaches a peak of MB \u223c \u221221 at around 50 rest-frame days and decays slowly. These observations clearly demonstrate that, at least in some cases, the same stellar collapse can drive both of the most extreme explosions in nature. A magnetar model cannot simultaneously explain both the GRB and supernova properties with consistent parameters for standard spin-down assumptions, but reasonable fits to the SN are found for both the radioactive power and circumstellar interaction. Phenomenologically, the SN is similar to SN 2007bi, suggested to be radioactively powered [10]. If GRB 230818A is radioactively powered, then massive core collapse can produce both a black hole and a very high ejecta and nickel mass. This would have substantial implica- tions for the study of SN and GRBs from first-generation stars, as well as for the production of the binary black hole population observed in gravitational waves.",
+   "abstract": "Gamma-ray bursts (GRBs) and superluminous supernovae (SLSNe) are the most energetic explosions known in nature. Both arise from the collapse of massive stars in low metallicity environments [1\u20134], and are likely driven to their extreme energetics by a black hole [5] or neutron star central engine [6, 7]. Their exceptional brightness has enabled us to probe stellar death from the nearby to very distant Universe [8, 9]. However, the relationship, if any, between these two extreme populations has been unclear. Here we report observations with the James Webb Space Telescope (JWST) and Hubble Space Telescope (HST) that uncover a superluminous supernova (SLSN) following a GRB (GRB 230818A) at z = 2.375. The supernova (SN) reaches a peak of MB \u223c \u221221 at around 50 rest-frame days and decays slowly. These observations clearly demonstrate that, at least in some cases, the same stellar collapse can drive both of the most extreme explosions in nature. A magnetar model cannot simultaneously explain both the GRB and supernova properties with consistent parameters for standard spin-down assumptions, but reasonable fits to the SN are found for both the radioactive power and circumstellar interaction. Phenomenologically, the SN is similar to SN 2007bi, suggested to be radioactively powered [10]. If GRB 230818A is radioactively powered, then massive core collapse can produce both a black hole and a very high ejecta and nickel mass. This would have substantial implications for the study of SN and GRBs from first-generation stars, as well as for the production of the binary black hole population observed in gravitational waves.",
    "institutes": [
     {
      "id": "I145872427",
@@ -4122,48 +4164,6 @@
   {
    "figures": [
     {
-     "file": "figures/W7147014040_0.png",
-     "caption": "Schematic illustration of a two-component jet structure and the associated forward\u2013reverse shock pairs formed in both the jet core and the wing. The top panel depicts the case of a fast wing, in which the emission is relativistically beamed away from an on-axis observer. The bottom panel shows the case of a slower wing, where the wing emission lies within the observer\u2019s beaming cone and is therefore detectable. The \u2026",
-     "matched": false
-    }
-   ],
-   "usage": "used",
-   "key": "W7147014040",
-   "title": "Systematic Study of Forward and Reverse Shock Afterglow Emission from Two-Component Jets",
-   "year": 2026,
-   "date": "2026-03-28",
-   "type": "preprint",
-   "authors": [
-    "Olzhas Mukazhanov",
-    "Ernazar B. Abdikamalov",
-    "Paz Beniamini"
-   ],
-   "journal": "arXiv",
-   "doi": "10.48550/arxiv.2603.27225",
-   "arxiv": "2603.27225",
-   "abstract": "Two-component jets are frequently invoked to explain complex features in gamma-ray burst (GRB) afterglows, such as late-time rebrightening and chromatic breaks. While many studies fit these models to individual events, a systematic exploration mapping the broader parameter space, particularly the reverse shock contribution, is currently lacking. To address this, we present a comprehensive systematic analysis of two-component jet signatures using numerical modeling with the VegasAfterglow code. Our modeling shows that observable rebrightenings in the forward shock require the wing to carry substantially more energy, while for the reverse shock the energies can be comparable. Because the two components can occupy different spectral regimes, spectral breaks may arise when the wing emission overtakes the core. When the wing's initial velocity is high, relativistic beaming can render its emission invisible to the on-axis observer. As the flow decelerates, the resulting debeaming produces a steeper rise in the observed emission, reaching temporal slopes as steep as about $4.5$ and peaking shortly after the core jet break. In this case, the wing masks the core's break, leaving only a single late-time break. Slower wings that are not initially beamed away do not obscure the core, allowing the observer to see two distinct jet breaks. At late times, the decaying post-jet-break slopes are unaffected and limited to temporal slopes of about $-p$. Additionally, the forward shock dominates the emission across most of the parameter space, while the reverse shock contributes noticeably only under conditions of high magnetization and long engine durations.",
-   "institutes": [
-    {
-     "id": "052bx8q98",
-     "name": "Nazarbayev University",
-     "ror": "https://ror.org/052bx8q98",
-     "country": "Kazakhstan",
-     "city": "Astana",
-     "lat": 51.1801,
-     "lng": 71.44598,
-     "homepage": "https://nu.edu.kz/",
-     "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64"
-    }
-   ],
-   "co_institutes": [],
-   "sources": [
-    "openalex:cites",
-    "openalex:fulltext"
-   ]
-  },
-  {
-   "figures": [
-    {
      "file": "figures/W7143337184_0.png",
      "caption": "Characteristics of the prompt X-ray emission of EP241113a observed by EP-WXT. (a) Upper panel: The light curve of the net count rate of EP241113a in the $0.5$--$4\\, keV$ band, with a time bin size of $3\\, s$. Middle panel: Cumulative X-ray photon count distribution as a function of time. Lower panel: The photon index in the absorbed power-law model for three time bins. The two vertical dashed lines mark the epochs \u2026",
      "matched": false
@@ -4184,7 +4184,7 @@
     "X. -L. Chen",
     "A. -L. Wang",
     "H. Sun",
-    "X. -F. Wang",
+    "X. -Y. Wang",
     "B. -B. Zhang",
     "Peter Gustaaf Jonker",
     "Y. Liu",
@@ -4212,7 +4212,7 @@
     "N. -C. Sun",
     "H. Gao",
     "V. S. Dhillon",
-    "J. H. An",
+    "J. An",
     "C. -H. Bai",
     "Antonio Martin-Carrillo",
     "H. P. Cheng",
@@ -4674,7 +4674,7 @@
     "Xiao-Fei Dong",
     "Jia Ren",
     "Wen-Long Zhang",
-    "E. P. T. Liang"
+    "E. Liang"
    ],
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae469e",
@@ -5011,7 +5011,7 @@
     "Chen-Zhou Cui",
     "Yu-Feng Fan",
     "Emilio Fern\u00e1ndez-Garc\u00eda",
-    "Guillermo Garc\u00eda- Segura",
+    "Guillermo Garc\u00eda-Segura",
     "Maria I. Gritsevich",
     "Sergiy Guziy",
     "D. Hiriart",
@@ -5425,7 +5425,19 @@
    "doi": "10.26021/16642",
    "arxiv": null,
    "abstract": "Fast astrophysical transients evolve on timescales of milliseconds to hours, making them among the most difficult phenomena to observe and model. Our understanding is limited by existing models that have not been tested against high-cadence data, and the still-unknown physical mechanisms behind some transient populations. This thesis studies two distinct, yet related challenges to modelling the fastest transients known. The first project evaluates the reliability and self-consistency of two well-known gamma-ray burst (GRB) afterglow modelling packages, afterglowpy and VegasAfterglow. Using dynamic nested sampling with dynesty, I simulate data under idealised conditions to test the self-consistency. I then simulate data that is representative of TESS and LSST observations, demonstrating that to recover parameters reliably, high-cadence data is needed. This same pipeline is applied to two known GRB afterglows, AT 2021buv (GRB 210204A), and AT 2024zuk (GRB 241030A), where I find that we cannot recover physical afterglow parameters when using TESS data with the spectroscopically defined redshift for either afterglow. Through the tests in this thesis parameter recovery is only possible with high-cadence, multi-band, noiseless data. In this thesis I also demonstrate that afterglowpy exhibits numerical instability that reduces its functionality when being used to fit to data. I also identified a fundamental error in the Redback modelling front-end that affects all band-pass calculations done prior to April 2025. Furthermore, I demonstrate that it is necessary to account for the integration time of high cadence telescopes such as TESS when modelling the peak brightness of fast transients, which significantly helps to improve fitting of the texp parameter for GRB afterglows. In the second project, I create a simulation framework to determine if the bimodal energy distributions (BEDs) seen in some hyperactive repeating fast radio bursts (FRBs) can be produced by relativistic beaming. Using six beam shape models and three intrinsic energy distributions across a large sample of simulated bursts, I find that only the combination of a relativistic beam with an isotropic plateau paired with a log-normal intrinsic energy distribution produced a BED consistent with observations. This framework provides a physically motivated beaming origin for the bimodality. Together these results demonstrate that high-cadence imaging of fast transients is essential to constrain their models. GRB afterglow packages require significant improvements before reliable parameters can be acquired by general users. Additionally, the FRB BEDs may be explained by geometric beaming effects, similar to those of GRB afterglows. With new upcoming time-domain instruments, such as the Argus Array, we need to look at the theory behind these fascinating phenomena to prepare for the influx of faster, fainter events we will discover in the coming decades.",
-   "institutes": [],
+   "institutes": [
+    {
+     "id": "I185492890",
+     "name": "University of Canterbury",
+     "ror": "https://ror.org/03y7q9t39",
+     "country": "New Zealand",
+     "city": "Christchurch",
+     "lat": -43.53333,
+     "lng": 172.63333,
+     "homepage": "https://www.canterbury.ac.nz",
+     "logo": "https://www.google.com/s2/favicons?domain=canterbury.ac.nz&sz=64"
+    }
+   ],
    "co_institutes": [],
    "sources": [
     "openalex:fulltext"
@@ -5444,7 +5456,7 @@
     "Hui Sun",
     "Lei Qian",
     "Dongyue Li",
-    "Yan-Long Hua",
+    "Y. L. Hua",
     "Li-Ping Xin",
     "Cheng-Kui Li",
     "Yihan Wang",
@@ -5893,7 +5905,7 @@
     "Thibeau Wouters",
     "P. T. H. Pang",
     "Mattia Bulla",
-    "H. Rose",
+    "Henrik Rose",
     "H. C. I. Wichern",
     "Tim Dietrich"
    ],
