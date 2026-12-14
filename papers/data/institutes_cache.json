@@ -3178,5 +3178,116 @@
   "lng": 115.81603,
   "homepage": "https://www.icrar.org",
   "logo": "https://www.google.com/s2/favicons?domain=icrar.org&sz=64"
+ },
+ "I114090438": {
+  "id": "I114090438",
+  "name": "Goethe University Frankfurt",
+  "ror": "https://ror.org/04cvxnb49",
+  "country": "Germany",
+  "city": "Frankfurt am Main",
+  "lat": 50.11552,
+  "lng": 8.68417,
+  "homepage": "https://www.uni-frankfurt.de",
+  "logo": "https://www.google.com/s2/favicons?domain=uni-frankfurt.de&sz=64"
+ },
+ "I4210152380": {
+  "id": "I4210152380",
+  "name": "Shenzhen Technology University",
+  "ror": "https://ror.org/04qzpec27",
+  "country": "China",
+  "city": "Shenzhen",
+  "lat": 22.54553985595703,
+  "lng": 114.06829833984375,
+  "homepage": "https://www.sztu.edu.cn",
+  "logo": "https://www.google.com/s2/favicons?domain=sztu.edu.cn&sz=64"
+ },
+ "I37987034": {
+  "id": "I37987034",
+  "name": "Guangzhou University",
+  "ror": "https://ror.org/05ar8rn06",
+  "country": "China",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "homepage": "https://www.gzhu.edu.cn",
+  "logo": "https://www.google.com/s2/favicons?domain=gzhu.edu.cn&sz=64"
+ },
+ "I4210097422": {
+  "id": "I4210097422",
+  "name": "Laboratoire d\u2019Astrophysique de Marseille",
+  "ror": "https://ror.org/00ssy9q55",
+  "country": "France",
+  "city": "Marseille",
+  "lat": 43.29695,
+  "lng": 5.38107,
+  "homepage": "https://www.lam.fr/",
+  "logo": "https://www.google.com/s2/favicons?domain=lam.fr&sz=64"
+ },
+ "I4210095986": {
+  "id": "I4210095986",
+  "name": "Laboratoire Univers et Particules de Montpellier",
+  "ror": "https://ror.org/00nrbzg90",
+  "country": "France",
+  "city": "Montpellier",
+  "lat": 43.61093,
+  "lng": 3.87635,
+  "homepage": "https://www.lupm.in2p3.fr",
+  "logo": "https://www.google.com/s2/favicons?domain=lupm.in2p3.fr&sz=64"
+ },
+ "I4387154366": {
+  "id": "I4387154366",
+  "name": "Universit\u00e9 Paris Diderot",
+  "ror": "https://ror.org/02n7qrg46",
+  "country": "France",
+  "city": "Paris",
+  "lat": 48.85340881347656,
+  "lng": 2.34879994392395,
+  "homepage": "http://www.univ-paris-diderot.fr/sc/site.php?bc=accueil&np=accueil",
+  "logo": "https://www.google.com/s2/favicons?domain=univ-paris-diderot.fr&sz=64"
+ },
+ "I4210103661": {
+  "id": "I4210103661",
+  "name": "Max Planck Institute for Astrophysics",
+  "ror": "https://ror.org/017qcv467",
+  "country": "Germany",
+  "city": "Garching",
+  "lat": 48.24896,
+  "lng": 11.65101,
+  "homepage": "http://www.mpa-garching.mpg.de/",
+  "logo": "https://www.google.com/s2/favicons?domain=mpa-garching.mpg.de&sz=64"
+ },
+ "I165859042": {
+  "id": "I165859042",
+  "name": "Huaibei Normal University",
+  "ror": "https://ror.org/03ek23472",
+  "country": "China",
+  "city": "Huaibei",
+  "lat": 33.97444,
+  "lng": 116.79167,
+  "homepage": "http://www.chnu.edu.cn/",
+  "logo": "https://www.google.com/s2/favicons?domain=chnu.edu.cn&sz=64"
+ },
+ "aff:school of astronomy and space science, nanjing university, nanjing 210023, china": {
+  "id": "01rxvg760",
+  "name": "Nanjing University",
+  "ror": "https://ror.org/01rxvg760",
+  "country": "China",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "homepage": "http://www.nju.edu.cn/english/",
+  "logo": "https://www.google.com/s2/favicons?domain=nju.edu.cn&sz=64"
+ },
+ "aff:key laboratory of modern astronomy and astrophysics (nanjing university), ministry of education, nanjing 210023, china": null,
+ "aff:center for astrophysics | harvard & smithsonian, 60 garden st. cambridge, ma 02138, usa": {
+  "id": "03c3r2d17",
+  "name": "Center for Astrophysics Harvard & Smithsonian",
+  "ror": "https://ror.org/03c3r2d17",
+  "country": "United States",
+  "city": "Cambridge",
+  "lat": 42.3751,
+  "lng": -71.10561,
+  "homepage": "https://pweb.cfa.harvard.edu/",
+  "logo": "https://www.google.com/s2/favicons?domain=pweb.cfa.harvard.edu&sz=64"
  }
 }

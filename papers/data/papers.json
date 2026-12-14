@@ -1,6 +1,272 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "papers": [
+  {
+   "figures": [
+    {
+     "file": "figures/W7225995047_0.png",
+     "caption": "Distributions of the kinetic energy $E_k$ inferred for the 15 SC bursts using afterglowpy (blue) and VegasAfterglow (red). The dashed vertical lines mark the corresponding median values, $ (E_k/erg) = 49.58$ and $49.60$. The agreement between the two distributions indicates that the treatment of the early blast-wave dynamics has a negligible effect on the inferred kinetic energies.",
+     "matched": true
+    }
+   ],
+   "usage": "used",
+   "key": "W7225995047",
+   "title": "Jet energetics and remnant magnetism in short gamma-ray bursts from binary neutron-star mergers: A statistical study via broadband afterglow modeling",
+   "year": 2026,
+   "date": "2026-12-09",
+   "type": "article",
+   "authors": [
+    "Changwen Zeng",
+    "Zhiwei Chen",
+    "Youjun Lu",
+    "Hui Sun",
+    "Jihui Zhang"
+   ],
+   "journal": "Astronomy and Astrophysics",
+   "doi": "10.1051/0004-6361/202661983",
+   "arxiv": "2611.16225",
+   "abstract": "Context : Short gamma-ray bursts (sGRBs) are widely believed to be associated with compact binary mergers, especially binary neutron star (BNS) mergers, and thus provide a probe of relativistic jet energetics and merger remnant properties. Aims : We aim to derive statistical constraints on the characteristic energetics of sGRBs and to explore the implications of these constraints on the magnetic field strength of the remnant black holes (BHs) required to power relativistic jets. Methods : We compiled a broadband afterglow dataset of 40 sGRBs and performed burst-by-burst forward-shock modeling using an off-axis Gaussian jet framework after removing the data potentially affected by additional energy injection. We derived the statistical distributions of the jet kinetic energy, E_\u030am k, and radiative efficiency, \u03b7_\u03b3. With the above distributions and results of compact binary population synthesis and numerical simulations, we estimated the characteristic magnetic field strength of BNS merger remnant BHs under the assumption of the Blandford\u2013Znajek (BZ) mechanism for jet launching. Results : For the 15 strictly constrained bursts, we infer a median beaming-corrected kinetic energy of E_ \u2243 3.8 erg and a radiative efficiency of \u03b7_\u03b3 $ erg and k 49 with corresponding 68% intervals of $ 5.1 ,1.9 48 50 0.09,0.79 , respectively. Assuming BZ-powered jets, we infer a characteristic magnetic field supplied by the surrounding accretion disk and threading the BH horizon of approximately 7 $ G, depending slightly on the assumed neutron star equation of state. Extending the analysis to the full sample yields a higher median field strength of approximately 2 G, with a 68% credible interval of approximately $ 2.3 ,2.4 15 16 G, with the high-energy and high-field tails predominantly contributed to by less well-constrained bursts. Conclusions : Our results highlight two key implications. First, statistical modeling of the broadband afterglow emission of sGRBs within a structured jet framework provides robust constraints on the jet energetics. Second, the inferred energetics enable us to probe the properties of the central engine, and imply a large BH magnetic field strength of B_ G. Comparing these values with the magnetic field distribution of pre-merger neutron stars suggests a characteristic magnetic field amplification factor of \u03b7_B BH 16 Such a large amplification factor provides an independent observational constraint on magnetic field amplification processes operating during BNS mergers and the subsequent formation of the BH system.",
+   "institutes": [
+    {
+     "id": "034t30j35",
+     "name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country": "China",
+     "city": "Beijing",
+     "lat": 39.9075,
+     "lng": 116.39723,
+     "homepage": "https://www.cas.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=cas.cn&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I114090438",
+     "name": "Goethe University Frankfurt",
+     "ror": "https://ror.org/04cvxnb49",
+     "country": "Germany",
+     "city": "Frankfurt am Main",
+     "lat": 50.11552,
+     "lng": 8.68417,
+     "homepage": "https://www.uni-frankfurt.de",
+     "logo": "https://www.google.com/s2/favicons?domain=uni-frankfurt.de&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites",
+    "openalex:fulltext"
+   ]
+  },
+  {
+   "key": "W7248781734",
+   "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+   "year": 2026,
+   "date": "2026-12-07",
+   "type": "preprint",
+   "authors": [
+    "Cui-Yuan Dai",
+    "Yuhan Yang",
+    "Xiang-Yu Wang",
+    "Eleonora Troja",
+    "Yi-Yun Huang",
+    "Jian-He Zheng",
+    "Bing Zhang",
+    "Hua-Li Li",
+    "Dong Xu",
+    "Li-Ping Xin",
+    "Zi-Pei Zhu",
+    "Ailing Wang",
+    "Tao An",
+    "Zhiping Jin",
+    "Qinyu Wu",
+    "Ignacio P\u00e9rez-Garc\u00eda",
+    "Siyu Wu",
+    "Alberto J. Castro-Tirado",
+    "Maria I. Gritsevich",
+    "Ruo-Yu Liu",
+    "Yuan Liu",
+    "Zi-Gao Dai",
+    "Xue-Feng Wu",
+    "Weimin Yuan",
+    "Qiu-Ju Huang",
+    "Haiwu Pan",
+    "Wenfeng Wen",
+    "Jiahua Wu"
+   ],
+   "journal": "arXiv",
+   "doi": "10.48550/arxiv.2612.11510",
+   "arxiv": "2612.11510",
+   "abstract": "Neutron star mergers are established gravitational-wave sources and progenitors of short-duration gamma-ray bursts (GRBs). As the GRB jet propagates through the merger ejecta, it deposits energy into the surrounding material, inflating a hot cocoon. Unlike the narrowly collimated jet, cocoon cooling emission is visible over a much wider range of viewing angles, offering a promising early electromagnetic counterpart to gravitational-wave events, especially for off-axis observers. Here we report the detection of an unusually short ($\\sim$20-second) soft X-ray transient by Einstein Probe (EP), EP251021b, accompanying a weak, untriggered GRB. The transient is well outside the stellar body of the putative host galaxy at $z\\simeq0.196$, while no underlying galaxy is detected in deep imaging at the transient position. The large offset between the X-ray transient and the host galaxy supports a neutron star merger origin for the transient. The unusually short duration of the X-ray emission and the low energetics in the gamma-ray emission (an isotropic-equivalent energy of $E_{\u03b3,\\rm iso}\\simeq3.8\\times10^{49}$ erg) point to a cocoon origin for the X-ray transient. Our results demonstrate that soft X-ray monitors, such as EP, can detect early electromagnetic counterparts of neutron star mergers, thereby rapidly localizing these events and enabling multi-messenger follow-up observations.",
+   "institutes": [
+    {
+     "id": "01rxvg760",
+     "name": "Nanjing University",
+     "ror": "https://ror.org/01rxvg760",
+     "country": "China",
+     "city": "Nanjing",
+     "lat": 32.06167,
+     "lng": 118.77778,
+     "homepage": "http://www.nju.edu.cn/english/",
+     "logo": "https://www.google.com/s2/favicons?domain=nju.edu.cn&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I116067653",
+     "name": "University of Rome Tor Vergata",
+     "ror": "https://ror.org/02p77k626",
+     "country": "Italy",
+     "city": "Rome",
+     "lat": 41.89193,
+     "lng": 12.51133,
+     "homepage": "https://web.uniroma2.it",
+     "logo": "https://www.google.com/s2/favicons?domain=web.uniroma2.it&sz=64"
+    },
+    {
+     "id": "I889458895",
+     "name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country": "Hong Kong",
+     "city": "Pok Fu Lam",
+     "lat": 22.26861,
+     "lng": 114.12924,
+     "homepage": "https://www.hku.hk",
+     "logo": "https://www.google.com/s2/favicons?domain=hku.hk&sz=64"
+    },
+    {
+     "id": "I19820366",
+     "name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country": "China",
+     "city": "Beijing",
+     "lat": 39.9075,
+     "lng": 116.39723,
+     "homepage": "https://www.cas.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=cas.cn&sz=64"
+    },
+    {
+     "id": "I4210164580",
+     "name": "National Astronomical Observatories",
+     "ror": "https://ror.org/058pyyv44",
+     "country": "China",
+     "city": "Beijing",
+     "lat": 40.00466537475586,
+     "lng": 116.38436889648438,
+     "homepage": "http://english.nao.cas.cn/",
+     "logo": "https://www.google.com/s2/favicons?domain=english.nao.cas.cn&sz=64"
+    },
+    {
+     "id": "I4210165038",
+     "name": "University of Chinese Academy of Sciences",
+     "ror": "https://ror.org/05qbk4x57",
+     "country": "China",
+     "city": "Beijing",
+     "lat": 39.9075,
+     "lng": 116.39723,
+     "homepage": "https://www.ucas.ac.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=ucas.ac.cn&sz=64"
+    },
+    {
+     "id": "I2801168720",
+     "name": "Yunnan Observatories",
+     "ror": "https://ror.org/02f42pw58",
+     "country": "China",
+     "city": "Kunming",
+     "lat": 24.88498306274414,
+     "lng": 102.83253479003906,
+     "homepage": "http://english.ynao.cas.cn/",
+     "logo": "https://www.google.com/s2/favicons?domain=english.ynao.cas.cn&sz=64"
+    },
+    {
+     "id": "I126520041",
+     "name": "University of Science and Technology of China",
+     "ror": "https://ror.org/04c4dkn09",
+     "country": "China",
+     "city": "Hefei",
+     "lat": 31.86389,
+     "lng": 117.28083,
+     "homepage": "https://ustc.edu.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=ustc.edu.cn&sz=64"
+    },
+    {
+     "id": "I2802340896",
+     "name": "Purple Mountain Observatory",
+     "ror": "https://ror.org/02eb4t121",
+     "country": "China",
+     "city": "Nanjing",
+     "lat": 32.06598663330078,
+     "lng": 118.82951354980469,
+     "homepage": "http://english.pmo.cas.cn/",
+     "logo": "https://www.google.com/s2/favicons?domain=english.pmo.cas.cn&sz=64"
+    },
+    {
+     "id": "I134820265",
+     "name": "Consejo Superior de Investigaciones Cient\u00edficas",
+     "ror": "https://ror.org/02gfc7t72",
+     "country": "Spain",
+     "city": "Madrid",
+     "lat": 40.4165,
+     "lng": -3.70256,
+     "homepage": "https://www.csic.es/",
+     "logo": "https://www.google.com/s2/favicons?domain=csic.es&sz=64"
+    },
+    {
+     "id": "I4210159146",
+     "name": "Instituto de Astrof\u00edsica de Andaluc\u00eda",
+     "ror": "https://ror.org/04ka0vh05",
+     "country": "Spain",
+     "city": "Granada",
+     "lat": 37.18817138671875,
+     "lng": -3.6066699028015137,
+     "homepage": "https://www.iaa.csic.es",
+     "logo": "https://www.google.com/s2/favicons?domain=iaa.csic.es&sz=64"
+    },
+    {
+     "id": "I82767444",
+     "name": "Universidad de M\u00e1laga",
+     "ror": "https://ror.org/036b2ww28",
+     "country": "Spain",
+     "city": "M\u00e1laga",
+     "lat": 36.72016,
+     "lng": -4.42034,
+     "homepage": "https://www.uma.es",
+     "logo": "https://www.google.com/s2/favicons?domain=uma.es&sz=64"
+    },
+    {
+     "id": "I4210152380",
+     "name": "Shenzhen Technology University",
+     "ror": "https://ror.org/04qzpec27",
+     "country": "China",
+     "city": "Shenzhen",
+     "lat": 22.54553985595703,
+     "lng": 114.06829833984375,
+     "homepage": "https://www.sztu.edu.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=sztu.edu.cn&sz=64"
+    },
+    {
+     "id": "I37987034",
+     "name": "Guangzhou University",
+     "ror": "https://ror.org/05ar8rn06",
+     "country": "China",
+     "city": "Guangzhou",
+     "lat": 23.11667,
+     "lng": 113.25,
+     "homepage": "https://www.gzhu.edu.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=gzhu.edu.cn&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites"
+   ],
+   "figures": [
+    {
+     "file": "figures/W7248781734_0.png",
+     "caption": "Prompt emission of EP251021b. Background-subtracted EP/WXT (top; 0.5--4 keV) and Fermi/GBM (bottom; 8--900 keV) light curves relative to the WXT $T_0$, shown in 3-s and 1-s bins, respectively. The black curve is the best-fitting Norris pulse model, the horizontal dashed line marks the $3 $ detection threshold, and the red vertical lines indicate $T_05$ and $T_95$ ($T_90, X=23.7$ s).",
+     "matched": false
+    }
+   ],
+   "usage": "used"
+  },
   {
    "figures": [
     {
@@ -37,7 +303,30 @@
      "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64"
     }
    ],
-   "co_institutes": [],
+   "co_institutes": [
+    {
+     "id": "I164950643",
+     "name": "Open University of Israel",
+     "ror": "https://ror.org/027z64205",
+     "country": "Israel",
+     "city": "Raanana",
+     "lat": 32.18360137939453,
+     "lng": 34.87385940551758,
+     "homepage": "http://www-e.openu.ac.il/",
+     "logo": "https://www.google.com/s2/favicons?domain=www-e.openu.ac.il&sz=64"
+    },
+    {
+     "id": "I193531525",
+     "name": "George Washington University",
+     "ror": "https://ror.org/00y4zzh67",
+     "country": "United States",
+     "city": "Washington",
+     "lat": 38.89511,
+     "lng": -77.03637,
+     "homepage": "http://www.gwu.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
+    }
+   ],
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
@@ -62,50 +351,6 @@
    "arxiv": null,
    "abstract": "Low-luminosity gamma-ray bursts (LLGRBs) are a poorly understood sub-class of long GRBs whose jet structure, circumburst environment and relation to supernovae remain open questions. We present the progress of a multiwavelength afterglow analysis of GRB\\,161219B/SN\\,2016jca ($z=0.1475$). We homogenise Swift/XRT, Swift/UVOT, GROND, ALMA and VLA data onto one dust-corrected flux-density scale (mJy) and fit them with the \\texttt{VegasAfterglow} forward-shock code and MCMC, for top-hat, Gaussian and power-law jets in uniform (ISM) and wind-like media, after removing the early reverse-shock phase, the supernova-dominated optical/NIR and scintillation-affected radio points. A wind medium is strongly preferred, and the wind power-law and top-hat jets give the best fits of the six models ($\\chi^2_{\\rm red}=15.22$ and $15.23$). With $\\chi^2_{\\rm red}\\approx15$ the formal intervals are conditional on the model and probably too narrow, while the relative comparison between models remains informative. The electron index $p\\simeq2.12$ and wind density $\\log A_\\ast\\simeq-2.34$ agree between the two best models, while the isotropic-equivalent energy, core angle and the electron and magnetic energy fractions lie at the edges of their priors, so the jet angles are not yet constrained. The jet is assumed on-axis and only the forward shock is modelled; we outline the reverse-shock and supernova modelling needed next.",
    "institutes": [],
-   "co_institutes": [],
-   "sources": [
-    "openalex:cites",
-    "openalex:fulltext"
-   ]
-  },
-  {
-   "figures": [
-    {
-     "file": "figures/W7225995047_0.png",
-     "caption": "Distributions of the kinetic energy $E_k$ inferred for the 15 SC bursts using afterglowpy (blue) and VegasAfterglow (red). The dashed vertical lines mark the corresponding median values, $ (E_k/erg) = 49.58$ and $49.60$. The agreement between the two distributions indicates that the treatment of the early blast-wave dynamics has a negligible effect on the inferred kinetic energies.",
-     "matched": true
-    }
-   ],
-   "usage": "used",
-   "key": "W7225995047",
-   "title": "Jet energetics and remnant magnetism in short gamma-ray bursts from binary neutron-star mergers: A statistical study via broadband afterglow modeling",
-   "year": 2026,
-   "date": "2026-11-12",
-   "type": "preprint",
-   "authors": [
-    "Changwen Zeng",
-    "Zhiwei Chen",
-    "Youjun Lu",
-    "Hui Sun",
-    "Jihui Zhang"
-   ],
-   "journal": "arXiv",
-   "doi": "10.48550/arxiv.2611.16225",
-   "arxiv": "2611.16225",
-   "abstract": "Short gamma-ray bursts (sGRBs) are believed to originate from compact binary mergers, particularly binary neutron star (BNS) mergers, providing a probe of jet energetics and merger remnants. We compile broadband afterglow observations of 40 sGRBs and perform forward-shock modeling with off-axis Gaussian jets, excluding data potentially affected by additional energy injection. We derive distributions of beaming-corrected jet kinetic energy $E_k$ and radiative efficiency $\u03b7_\u03b3$, and combine these with binary population synthesis and numerical simulations to infer remnant black hole (BH) magnetic fields assuming the Blandford-Znajek (BZ) jet-launching mechanism. For the 15 strictly constrained bursts, we find a median $E_k\\simeq3.8\\times10^{49}$ erg and $\u03b7_\u03b3\\simeq0.35$, with respective 68% intervals of $[5.1\\times10^{48},1.9\\times10^{50}]$ erg and [0.09, 0.79]. The inferred magnetic field supplied by the accretion disk and threading the BH horizon is approximately $7\\times10^{15}$ G, with a 68% credible interval of $[2.3\\times10^{15},2.4\\times10^{16}]$ G, depending slightly on the neutron star equation of state. The full sample yields a higher median field of approximately $2\\times10^{16}$ G, with the high-energy and high-field tails predominantly contributed by less well-constrained bursts. These results provide statistical constraints on sGRB jet energetics and suggest characteristic BH magnetic fields of order $10^{16}$ G. Comparison with pre-merger neutron star magnetic fields indicates a characteristic amplification factor of $\u03b7_B\\sim10^3$, providing an observational constraint on magnetic field amplification during BNS mergers and subsequent BH formation.",
-   "institutes": [
-    {
-     "id": "034t30j35",
-     "name": "Chinese Academy of Sciences",
-     "ror": "https://ror.org/034t30j35",
-     "country": "China",
-     "city": "Beijing",
-     "lat": 39.9075,
-     "lng": 116.39723,
-     "homepage": "https://www.cas.cn",
-     "logo": "https://www.google.com/s2/favicons?domain=cas.cn&sz=64"
-    }
-   ],
    "co_institutes": [],
    "sources": [
     "openalex:cites",
@@ -205,7 +450,107 @@
    "arxiv": "2611.16421",
    "abstract": "Recent advances in fast X-ray transient studies have been driven by the wide-field, sensitive soft X-ray monitoring capabilities of the Einstein Probe (EP), enabling the prompt detection and localization of previously underexplored events. EP observations offer new opportunities to investigate the origins, emission mechanisms, and population properties of newly discovered fast X-ray transients. We present multiwavelength observations of EP250226a, an extragalactic fast X-ray transient associated with GRB 250226A. We jointly analyze the prompt emission from soft X-rays to gamma rays and the X-ray afterglow spectra. We collect optical photometric data, perform empirical and afterglow model-based analyses, and present optical-to-infrared spectroscopy, measuring the equivalent widths of absorption lines. The spectroscopic redshift is $z = 3.314$, and the isotropic-equivalent gamma-ray energy is $E_\\mathrm{iso}\\simeq7.32\\times10^{53}$ erg. Its location in the Amati diagram is consistent with a massive-star core-collapse origin (Type II GRB). The fluence ratio $\\rm{S}(25-50\\,\\rm{keV})/\\rm{S}(50-100\\,\\rm{keV})=0.57\\pm0.06$ supports its classification as a classical GRB. The X-ray and optical afterglows show achromatic behavior. Among the models considered, a top-hat jet propagating into a uniform interstellar medium best describes the multiwavelength afterglow. This model suggests a highly collimated, nearly on-axis jet, with an isotropic-equivalent kinetic energy of $E_\\mathrm{k,iso}\\simeq4.07\\times10^{55}$ erg, a gamma-ray radiative efficiency of $\u03b7_\u03b3\\simeq 1.77\\%$, and a low magnetic-field energy fraction of $\\log \u03b5_\\mathrm{B,FS} \\simeq -6.52$. EP250226a exhibits typical long-duration GRB properties, with the first soft X-ray peak coinciding with the gamma-ray prompt emission, while the soft X-ray emission lasts significantly longer than the gamma-ray emission.",
    "institutes": [],
-   "co_institutes": [],
+   "co_institutes": [
+    {
+     "id": "I4210097422",
+     "name": "Laboratoire d\u2019Astrophysique de Marseille",
+     "ror": "https://ror.org/00ssy9q55",
+     "country": "France",
+     "city": "Marseille",
+     "lat": 43.29695,
+     "lng": 5.38107,
+     "homepage": "https://www.lam.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=lam.fr&sz=64"
+    },
+    {
+     "id": "I4405253179",
+     "name": "Laboratoire d'\u00c9tude de l'Univers et des Ph\u00e9nom\u00e8nes Extr\u00eames",
+     "ror": "https://ror.org/00cpdar66",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://lux.observatoiredeparis.psl.eu",
+     "logo": "https://www.google.com/s2/favicons?domain=lux.observatoiredeparis.psl.eu&sz=64"
+    },
+    {
+     "id": "I2738703131",
+     "name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+     "ror": "https://ror.org/00jjx8s55",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://www.cea.fr",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    },
+    {
+     "id": "I2799535048",
+     "name": "Centre National d'\u00c9tudes Spatiales",
+     "ror": "https://ror.org/04h1h0y33",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://cnes.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=cnes.fr&sz=64"
+    },
+    {
+     "id": "I2801360556",
+     "name": "CEA Paris-Saclay - Etablissement de Saclay",
+     "ror": "https://ror.org/01fv25t22",
+     "country": "France",
+     "city": "Saclay",
+     "lat": 48.7326,
+     "lng": 2.16923,
+     "homepage": "https://www.cea.fr/Pages/le-cea/les-centres-cea/paris-saclay.aspx",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    },
+    {
+     "id": "I4210086977",
+     "name": "Astrophysique, Instrumentation et Mod\u00e9lisation",
+     "ror": "https://ror.org/0015h8611",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://fr.u-paris.fr/laboratoires/astrophysique-instrumentation-modelisation",
+     "logo": "https://www.google.com/s2/favicons?domain=fr.u-paris.fr&sz=64"
+    },
+    {
+     "id": "I4210128565",
+     "name": "CEA Paris-Saclay",
+     "ror": "https://ror.org/03n15ch10",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://www.cea.fr/paris-saclay",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    },
+    {
+     "id": "I4210134832",
+     "name": "Laboratoire de Physique des 2 Infinis Ir\u00e8ne Joliot-Curie",
+     "ror": "https://ror.org/03gc1p724",
+     "country": "France",
+     "city": "Orsay",
+     "lat": 48.69572,
+     "lng": 2.18727,
+     "homepage": "https://www.ijclab.in2p3.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=ijclab.in2p3.fr&sz=64"
+    },
+    {
+     "id": "I4210165232",
+     "name": "Institut de Recherche sur les Lois Fondamentales de l'Univers",
+     "ror": "https://ror.org/05k705z76",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://irfu.cea.fr",
+     "logo": "https://www.google.com/s2/favicons?domain=irfu.cea.fr&sz=64"
+    }
+   ],
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
@@ -289,8 +634,142 @@
    "doi": "10.48550/arxiv.2610.41005",
    "arxiv": "2610.41005",
    "abstract": "In 2024, two new missions were launched to detect high-energy transients. EP and SVOM aim to observe soft transients from X-ray rich gamma-ray bursts (XRR), X-ray flashes (XRF), to fast X-ray transients (FXT). GRB 241113B, the first soft gamma-ray burst (GRB) jointly detected by EP and SVOM from soft X-rays to gamma-rays (0.5--1000~keV). GRB 241113B has an $E^{obs}_{peak} \\approx 35$ keV and a redshift (z) likely between 0.5 and 3.5, with $T_{90,\u03b3} \\approx 42$~s (4--30~keV). This burst can be classified as either an XRR or XRF, depending on the fluence ratio used. The afterglow is achromatic and featureless with a normal decay ($\u03b1\\approx -1.40$). The prompt emission does not satisfy the shock-breakout relation, and thus a geometry comprised of a jet is preferred. However, the afterglow fitting favors a jet viewed on-axis dominated by synchrotron emission due to electrons in a slow cooling regime, interacting with a wind medium. The bulk Lorentz factor ($\u0393$) indicates that the motion of the jet is ultrarelativistic ($\u0393_{0}>100$), which discards the dirty fireball model. Hence, the jet baryon loading should be compatible with that of classical GRBs (C-GRBs). The prompt spectral properties of GRB 241113B ($\u03b1$, $E^{\\mathrm{obs}}_{\\mathrm{peak}}$, $E_{\u03b3,iso}$) are comparable to those of XRFs/XRRs and are in the continuity of the C-GRB distributions, setting it apart from the extragalatic FXT population solely detected by EP. Hence, the SVOM mission, with the benefit brought by the instrument ECLAIRs with its high sensitivity and low energy threshold (at 4keV), is able to detect the potential $\u03b3$-ray counterpart of soft transients also observed by EP and help to differentiate them from FXTs. The latter show the interest of the joint operation of both missions to better study the landscape of soft transients.",
-   "institutes": [],
-   "co_institutes": [],
+   "institutes": [
+    {
+     "id": "I2738703131",
+     "name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+     "ror": "https://ror.org/00jjx8s55",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://www.cea.fr",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    },
+    {
+     "id": "I2801360556",
+     "name": "CEA Paris-Saclay - Etablissement de Saclay",
+     "ror": "https://ror.org/01fv25t22",
+     "country": "France",
+     "city": "Saclay",
+     "lat": 48.7326,
+     "lng": 2.16923,
+     "homepage": "https://www.cea.fr/Pages/le-cea/les-centres-cea/paris-saclay.aspx",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    },
+    {
+     "id": "I4210086977",
+     "name": "Astrophysique, Instrumentation et Mod\u00e9lisation",
+     "ror": "https://ror.org/0015h8611",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://fr.u-paris.fr/laboratoires/astrophysique-instrumentation-modelisation",
+     "logo": "https://www.google.com/s2/favicons?domain=fr.u-paris.fr&sz=64"
+    },
+    {
+     "id": "I4210128565",
+     "name": "CEA Paris-Saclay",
+     "ror": "https://ror.org/03n15ch10",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://www.cea.fr/paris-saclay",
+     "logo": "https://www.google.com/s2/favicons?domain=cea.fr&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I4210095986",
+     "name": "Laboratoire Univers et Particules de Montpellier",
+     "ror": "https://ror.org/00nrbzg90",
+     "country": "France",
+     "city": "Montpellier",
+     "lat": 43.61093,
+     "lng": 3.87635,
+     "homepage": "https://www.lupm.in2p3.fr",
+     "logo": "https://www.google.com/s2/favicons?domain=lupm.in2p3.fr&sz=64"
+    },
+    {
+     "id": "I185839726",
+     "name": "Institut Universitaire de France",
+     "ror": "https://ror.org/055khg266",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.847469329833984,
+     "lng": 2.348695993423462,
+     "homepage": "http://iuf.amue.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=iuf.amue.fr&sz=64"
+    },
+    {
+     "id": "I2801766991",
+     "name": "Institut d'Astrophysique de Paris",
+     "ror": "https://ror.org/022bnxw24",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "http://www.iap.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=iap.fr&sz=64"
+    },
+    {
+     "id": "I4210097422",
+     "name": "Laboratoire d\u2019Astrophysique de Marseille",
+     "ror": "https://ror.org/00ssy9q55",
+     "country": "France",
+     "city": "Marseille",
+     "lat": 43.29695,
+     "lng": 5.38107,
+     "homepage": "https://www.lam.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=lam.fr&sz=64"
+    },
+    {
+     "id": "I4387154366",
+     "name": "Universit\u00e9 Paris Diderot",
+     "ror": "https://ror.org/02n7qrg46",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85340881347656,
+     "lng": 2.34879994392395,
+     "homepage": "http://www.univ-paris-diderot.fr/sc/site.php?bc=accueil&np=accueil",
+     "logo": "https://www.google.com/s2/favicons?domain=univ-paris-diderot.fr&sz=64"
+    },
+    {
+     "id": "I4210165452",
+     "name": "Institut de Recherche en Astrophysique et Plan\u00e9tologie",
+     "ror": "https://ror.org/05hm2ja81",
+     "country": "France",
+     "city": "Toulouse",
+     "lat": 43.60426,
+     "lng": 1.44367,
+     "homepage": "http://www.irap.omp.eu/en",
+     "logo": "https://www.google.com/s2/favicons?domain=irap.omp.eu&sz=64"
+    },
+    {
+     "id": "I2799535048",
+     "name": "Centre National d'\u00c9tudes Spatiales",
+     "ror": "https://ror.org/04h1h0y33",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://cnes.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=cnes.fr&sz=64"
+    },
+    {
+     "id": "I4405253179",
+     "name": "Laboratoire d'\u00c9tude de l'Univers et des Ph\u00e9nom\u00e8nes Extr\u00eames",
+     "ror": "https://ror.org/00cpdar66",
+     "country": "France",
+     "city": "Paris",
+     "lat": 48.85341,
+     "lng": 2.3488,
+     "homepage": "https://lux.observatoiredeparis.psl.eu",
+     "logo": "https://www.google.com/s2/favicons?domain=lux.observatoiredeparis.psl.eu&sz=64"
+    }
+   ],
    "sources": [
     "openalex:cites",
     "openalex:fulltext"
@@ -818,7 +1297,6 @@
     }
    ],
    "sources": [
-    "ads",
     "openalex:cites"
    ]
   },
@@ -983,6 +1461,50 @@
     "openalex:cites",
     "openalex:fulltext"
    ]
+  },
+  {
+   "key": "W7224973238",
+   "title": "Multi-messenger Astronomy with GRANDMA",
+   "year": 2026,
+   "date": "2026-10-09",
+   "type": "dissertation",
+   "authors": [
+    "S. Antier"
+   ],
+   "journal": "HAL",
+   "doi": "",
+   "arxiv": null,
+   "abstract": "Multi-messenger astronomy offers an extraordinary opportunity to increase our understanding of compact objects (neutron stars and stellar-mass black holes) and their interactions by combining information from different messengers: light and gravitational waves. I actively contributed to GW170817, the only multi-messenger event detected to date involving a neutron-star merger observed through both gravitational waves and electromagnetic emission. This event established the connection between such mergers and short gamma-ray bursts, produced by the interaction of a relativistic jet launched shortly after the formation of a new compact object, as well as with kilonovae, which shows the radioactive heating of freshly synthesised heavy elements ejected during the merger of two compact objects. Over the past ten years, I have devoted my research to the development of this emerging field, with a particular focus on the search for new kilonovae and multi-messenger events. My work is primarily observational, but also encompasses the development of collaborative infrastructures for data analysis and multi-physics environments designed to combine and cross-correlate multi-messenger information. In this context, in 2018 I created the Global Rapid Advanced Network Devoted to Multi-messenger Addicts (GRANDMA), a worldwide network of experts and telescopes dedicated to the rapid follow-up of gravitational-wave events and other types of transient phenomena.",
+   "institutes": [
+    {
+     "id": "I277688954",
+     "name": "Universit\u00e9 Paris-Saclay",
+     "ror": "https://ror.org/03xjwb503",
+     "country": "France",
+     "city": "Gif-sur-Yvette",
+     "lat": 48.68333,
+     "lng": 2.13333,
+     "homepage": "https://www.universite-paris-saclay.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=universite-paris-saclay.fr&sz=64"
+    },
+    {
+     "id": "I4210134832",
+     "name": "Laboratoire de Physique des 2 Infinis Ir\u00e8ne Joliot-Curie",
+     "ror": "https://ror.org/03gc1p724",
+     "country": "France",
+     "city": "Orsay",
+     "lat": 48.69572,
+     "lng": 2.18727,
+     "homepage": "https://www.ijclab.in2p3.fr/",
+     "logo": "https://www.google.com/s2/favicons?domain=ijclab.in2p3.fr&sz=64"
+    }
+   ],
+   "co_institutes": [],
+   "sources": [
+    "openalex:cites"
+   ],
+   "figures": [],
+   "usage": "unverified"
   },
   {
    "figures": [
@@ -3135,6 +3657,118 @@
    ]
   },
   {
+   "key": "W7167943751",
+   "title": "Compact Objects Merging with Stars as an Origin of Ultra-Long Gamma-Ray Bursts and Luminous Fast Blue Optical Transients",
+   "year": 2026,
+   "date": "2026-07-08",
+   "type": "preprint",
+   "authors": [
+    "V. Ashley Villar",
+    "Anya E. Nugent",
+    "Eric Burns",
+    "Brian D. Metzger",
+    "Tarraneh Eftekhari",
+    "Jakub Klencki",
+    "Chris L. Fryer"
+   ],
+   "journal": "arXiv",
+   "doi": "10.48550/arxiv.2607.07819",
+   "arxiv": "2607.07819",
+   "abstract": "Ultra-long gamma-ray bursts (ULGRBs) and luminous fast blue optical transients (LFBOTs) are two rare classes of engine-driven transients whose physical connection remains unknown. It has been suggested that both may arise from the mergers of a massive helium core with a compact object. We investigate this common origin by reanalyzing the optical counterpart of the highly unusual GRB111209A/SN2011kl associated with an ULGRB in the context of a recently developed, analytical LFBOT model. We find that SN2011kl is broadly consistent with an LFBOT origin, exhibiting a rapid, luminous and blue early emission. However, compared to the LFBOT population, SN2011kl features a longer \"plateau\" of emission ~2 weeks post-merger, dominated in our model by shock-powered luminosity, as well as stronger UV suppression. We additionally compare the host galaxy environments of five ULGRBs to those of LFBOTs and classical LGRBs. We find that ULGRBs, similar to LFBOTs and long GRBs, tend to occur in lower mass (<10^10 Msol) galaxies with higher amounts of active star formation than observed for field galaxy populations at similar redshifts. Together, these results support a shared progenitor for at least a subset of ULGRBs and LFBOTs.",
+   "institutes": [
+    {
+     "id": "03c3r2d17",
+     "name": "Center for Astrophysics Harvard & Smithsonian",
+     "ror": "https://ror.org/03c3r2d17",
+     "country": "United States",
+     "city": "Cambridge",
+     "lat": 42.3751,
+     "lng": -71.10561,
+     "homepage": "https://pweb.cfa.harvard.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=pweb.cfa.harvard.edu&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I121820613",
+     "name": "Louisiana State University",
+     "ror": "https://ror.org/05ect4e57",
+     "country": "United States",
+     "city": "Baton Rouge",
+     "lat": 30.44332,
+     "lng": -91.18747,
+     "homepage": "http://www.lsu.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=lsu.edu&sz=64"
+    },
+    {
+     "id": "I4387153999",
+     "name": "Flatiron Institute",
+     "ror": "https://ror.org/00sekdz59",
+     "country": "United States",
+     "city": "New York",
+     "lat": 40.71427,
+     "lng": -74.00597,
+     "homepage": "https://www.simonsfoundation.org/flatiron/",
+     "logo": "https://www.google.com/s2/favicons?domain=simonsfoundation.org&sz=64"
+    },
+    {
+     "id": "I78577930",
+     "name": "Columbia University",
+     "ror": "https://ror.org/00hj8s172",
+     "country": "United States",
+     "city": "New York",
+     "lat": 40.71427,
+     "lng": -74.00597,
+     "homepage": "https://www.columbia.edu",
+     "logo": "https://www.google.com/s2/favicons?domain=columbia.edu&sz=64"
+    },
+    {
+     "id": "I4210103661",
+     "name": "Max Planck Institute for Astrophysics",
+     "ror": "https://ror.org/017qcv467",
+     "country": "Germany",
+     "city": "Garching",
+     "lat": 48.24896,
+     "lng": 11.65101,
+     "homepage": "http://www.mpa-garching.mpg.de/",
+     "logo": "https://www.google.com/s2/favicons?domain=mpa-garching.mpg.de&sz=64"
+    },
+    {
+     "id": "I1343871089",
+     "name": "Los Alamos National Laboratory",
+     "ror": "https://ror.org/01e41cf67",
+     "country": "United States",
+     "city": "Los Alamos",
+     "lat": 35.88808059692383,
+     "lng": -106.30696868896484,
+     "homepage": "http://lanl.gov/",
+     "logo": "https://www.google.com/s2/favicons?domain=lanl.gov&sz=64"
+    },
+    {
+     "id": "I193531525",
+     "name": "George Washington University",
+     "ror": "https://ror.org/00y4zzh67",
+     "country": "United States",
+     "city": "Washington",
+     "lat": 38.89511,
+     "lng": -77.03637,
+     "homepage": "http://www.gwu.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
+    }
+   ],
+   "sources": [
+    "ads"
+   ],
+   "figures": [
+    {
+     "file": "figures/W7167943751_0.png",
+     "caption": "Multi-band, joint fit for the GRB\\,111209A afterglow and SN 2011kl optical transient. We use fixed host-galaxy AB magnitudes of $m_u = 26.0$, $m_g = 25.66$, $m_r = 25.04$, $m_i = 24.36$, $m_z = 24.02$, $m_J = 23.39$, $m_H = 22.84$, and $m_K_s = 21.56$ . Open symbols before 1.2 rest-frame days mark the early rebrightening and are excluded from the fit.",
+     "matched": false
+    }
+   ],
+   "usage": "used"
+  },
+  {
    "figures": [],
    "usage": "unverified",
    "key": "W7167492665",
@@ -3748,7 +4382,7 @@
     "J. P. U. Fynbo",
     "Jillian Rastinejad",
     "Benjamin P. Gompertz",
-    "Peter Gustaaf Jonker",
+    "P. G. Jonker",
     "Antonio Martin-Carrillo",
     "S. Belkin",
     "D O\u2019Neill",
@@ -4186,7 +4820,7 @@
     "H. Sun",
     "X. -Y. Wang",
     "B. -B. Zhang",
-    "Peter Gustaaf Jonker",
+    "P. G. Jonker",
     "Y. Liu",
     "Wei Yuan",
     "D. Xu",
@@ -5409,6 +6043,27 @@
     "openalex:cites",
     "openalex:fulltext"
    ]
+  },
+  {
+   "key": "W7242257540",
+   "title": "Forecasting CHORD's ability to detect GRB and TDE afterglows",
+   "year": 2026,
+   "date": "2026-01-01",
+   "type": "dissertation",
+   "authors": [
+    "Josh Goodeve"
+   ],
+   "journal": "eScholarship@McGill (McGill)",
+   "doi": "10.82308/56680",
+   "arxiv": null,
+   "abstract": "Slow radio transients, which evolve over days to years and include phenomena such astidal disruption events (TDEs) and gamma-ray burst (GRB) afterglows, have been thesubject of a surge of unexpected discoveries in recent years, but their study is limitedby a small population size. Such transients are faint, slowly-evolving and rare, and sotime-domain radio surveys sensitive to them are difficult and require a large footprint,excellent sensitivity, and repeated observations. The Canadian Hydrogen Observatoryand Radio transient Detector (CHORD), currently under construction, may be capableof such a survey. This thesis is an investigation of this possibility. To evaluate CHORDin this context, I perform an analytic forecast of achieveable noise performance andsource confusion, and create detailed simulations of a time-domain survey with CHORD.These simulations include realistic transients, variable backgrounds, radiometer noise,and beam effects. I find CHORD\u2019s capability is limited by its poor angular resolutionand synthesized beam, which manifest as source confusion, rather than by its thermalnoise performance. The confusion floor in CHORD images will be \u223c10 mJy/beam at1.4 GHz. Confused radio-loud active galactic nuclei of 1 \u2212 10 mJy are capable of pro-ducing observed intensity changes \u2273 1 mJy/beam on the same timescales as synchrotrontransients, making a traditional untargeted search impractical. Expressions for makingstraightforward predictions of CHORD continuum imaging noise and confusion outcomesare provided and validated against simulation. Four transient-sensitive statistics are pro-posed and used to search for simulated transients. In this way, a majority which reach\u2273 1 mJy can be identified. A 5-year, 4-declination survey with CHORD is forecast todetect 30-40 potential jetted TDEs, late-time radio brightening from 10-20 non-jettedTDEs, and could detect orphan afterglows from \u223c10 nearby GRBs. CHORD is bestcharacterized as an instrument which can detect slow transients, but that cannot providereliable measurements of their lightcurves or spectra due to confusion. Even a mod-est extension of CHORD to include moderately longer, non-regular baselines can vastlyimprove source confusion. Such an array extension would allow CHORD\u2019s excellent ra-diometer noise performance to be realized, enabling a survey which could reach an imageRMS of only a few tens of \u03bcJy/beam with a 1-day cadence. This would be unprecedentedfor a wide-field time domain survey and could be immensely valuable for slow transientscience",
+   "institutes": [],
+   "co_institutes": [],
+   "sources": [
+    "openalex:cites"
+   ],
+   "figures": [],
+   "usage": "unverified"
   },
   {
    "figures": [],
