@@ -68,6 +68,7 @@ class BenchmarkSession:
     compiler: str = "unknown"
     compile_flags: str = "unknown"
     cpu: str = "unknown"
+    timing_only: bool = False
     configs: List[ConfigResult] = field(default_factory=list)
 
 # ---------------------------------------------------------------------------
@@ -392,14 +393,14 @@ class ComprehensiveBenchmark:
     # Output
     # -----------------------------------------------------------------------
 
-    def save_results(self, filepath: str):
+    def save_results(self, filepath: str, timing_only: bool = False):
         from validation.common import get_runtime_build_info
         build = get_runtime_build_info()
         session = BenchmarkSession(
             timestamp=datetime.now().isoformat(), commit=get_git_commit(), platform=get_platform_info(),
             python_version=sys.version.split()[0], vegasafterglow_version=get_vegasafterglow_version(),
             compiler=build.get("Compiler", "unknown"), compile_flags=build.get("Flags", "unknown"),
-            cpu=build.get("CPU", "unknown"), configs=self.results,
+            cpu=build.get("CPU", "unknown"), timing_only=timing_only, configs=self.results,
         )
         path = Path(filepath)
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -476,7 +477,7 @@ def main():
                        n_workers=args.parallel, timeout=args.timeout)
 
     b.print_summary()
-    b.save_results(str(Path(__file__).parent / args.output))
+    b.save_results(str(Path(__file__).parent / args.output), timing_only=args.fast and not args.convergence)
 
 
 if __name__ == "__main__":

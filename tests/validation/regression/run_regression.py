@@ -123,12 +123,14 @@ SPECTRAL_REGIMES = {
             "segments": [("below_nu_c", 2.0), ("nu_c_to_nu_m", 2.0), ("nu_m_to_nu_a", F(5,2)), ("above_nu_a", "-p/2")]},
 }
 
+# "unresolved": segments too narrow to fit at this configuration; any other missing segment is a failure.
 REGIME_TEST_CONFIGS = {
     "I":   {"medium": "ISM", "t": 5e3,  "n_ism": 0.1, "eps_B": 1e-2, "eps_e": 1e-1},
     "II":  {"medium": "ISM", "t": 5e4,  "n_ism": 1e6, "eps_B": 1e-5, "eps_e": 5e-2},
     "III": {"medium": "ISM", "t": 1e5,  "n_ism": 30,  "eps_B": 1e-1, "eps_e": 1e-1, "xi_e": 5e-3},
     "IV":  {"medium": "ISM", "t": 1e5,  "eps_B": 0.3, "eps_e": 0.3,  "n_ism": 1e6,  "xi_e": 5e-3},
-    "V":   {"medium": "ISM", "t": 1e4,  "n_ism": 1e8, "eps_e": 0.01, "eps_B": 3e-1, "xi_e": 1},
+    "V":   {"medium": "ISM", "t": 1e4,  "n_ism": 1e8, "eps_e": 0.01, "eps_B": 3e-1, "xi_e": 1,
+            "unresolved": ("nu_c_to_nu_m",)},
 }
 
 # --- Helpers ---
@@ -338,6 +340,7 @@ class RegressionRunner:
             mk = _MEDIUM_KEY.get(medium, medium)
             print(f"\n  Regime {_bold(regime_name)}")
             model = create_model(medium, **{k: config[k] for k in ("eps_e", "eps_B", "xi_e", "n_ism", "A_star") if k in config})
+            accounted, error = set(config.get("unresolved", ())), "no usable frequency range"
             try:
                 details = model.details(t_test * 0.9, t_test * 1.1)
                 idx = np.argmin(np.abs(np.array(details.fwd.t_obs)[0, 0, :] - t_test))
@@ -356,6 +359,7 @@ class RegressionRunner:
                     result = {"name": f"Regime {regime_name}: {sr['segment']}", "regime": regime_name, "segment": sr["segment"],
                               "type": "spectrum_shape", **{k: sr[k] for k in ("expected", "expected_expr", "measured", "tolerance", "passed")}}
                     self._record(result, "spectrum_shapes", mk)
+                    accounted.add(sr["segment"])
                     if sr['measured'] is not None:
                         tag = _bold_green("PASS") if sr['passed'] else _bold_red("FAIL")
                         print(f"    {sr['segment']}: β = {sr['measured']:.2f} (expected {sr['expected']:.2f}) [{tag}]")
@@ -367,6 +371,17 @@ class RegressionRunner:
                     "segments": [{"name": f"Regime {regime_name}: {s['segment']}", **s} for s in seg_results]}
             except Exception as e:
                 print(f"    {_bold_red('ERROR')}: {e}")
+                error = f"{type(e).__name__}: {e}"
+
+            for seg_name, expected_beta in SPECTRAL_REGIMES[regime_name]["segments"]:
+                if seg_name in accounted:
+                    continue
+                self._record({"name": f"Regime {regime_name}: {seg_name}", "regime": regime_name, "segment": seg_name,
+                              "type": "spectrum_shape", "expected": _eval_beta(expected_beta, self.p),
+                              "expected_expr": _beta_expr(expected_beta), "measured": None,
+                              "tolerance": SPECTRAL_TOLERANCE, "passed": False, "message": error},
+                             "spectrum_shapes", mk)
+                print(f"    {seg_name}: {_bold_red('not measured')} ({error})")
 
     # --- Reverse Shock Tests ---
 

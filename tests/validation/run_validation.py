@@ -2,6 +2,7 @@
 """Unified validation runner for VegasAfterglow CI/CD pipelines."""
 
 import argparse
+import math
 import os
 import subprocess
 import sys
@@ -19,6 +20,10 @@ BENCH_RESULTS_PATH = VALIDATION_DIR / "benchmark" / "results" / "benchmark_histo
 REGR_RESULTS_PATH = VALIDATION_DIR / "regression" / "results" / "regression_results.json"
 
 
+def _is_measured(errors, idx):
+    return 0 <= idx < len(errors) and errors[idx] is not None and math.isfinite(errors[idx])
+
+
 def check_benchmark_results(json_path, strict=False):
     data, err = load_json_safe(json_path)
     if err:
@@ -26,29 +31,35 @@ def check_benchmark_results(json_path, strict=False):
     configs = data.get("configs", [])
     if not configs:
         return False, "No benchmark configurations found"
+    if data.get("timing_only"):
+        return True, f"{_bold_green('Benchmark PASSED')}: {len(configs)} configurations timed, no convergence scans"
 
     failed, passed, acceptable, total = [], 0, 0, 0
     for cfg_idx, config in enumerate(configs, 1):
+        name = f"#{cfg_idx} {config.get('jet_type', '?')}/{config.get('medium', '?')}/{config.get('radiation', '?')}"
         for dim in ("phi_convergence", "theta_convergence", "t_convergence"):
-            conv = config.get(dim)
-            if not conv:
-                continue
             total += 1
+            dim_name = dim.replace("_convergence", "")
+            conv = config.get(dim) or {}
             mean_by_band = conv.get("mean_errors_by_band", {})
             errs_by_band = conv.get("errors_by_band", {})
-            if not mean_by_band and not errs_by_band:
+            if not mean_by_band or not errs_by_band:
+                failed.append(f"{name} ({dim_name}): no convergence result")
                 continue
 
-            dim_name = dim.replace("_convergence", "")
             fiducial_val = FIDUCIAL_VALUES.get(dim_name, 0)
             fid_idx = find_fiducial_index(conv.get("values", []), fiducial_val)
             if fid_idx < 0:
                 fid_idx = len(conv.get("values", [])) - 1
 
+            unmeasured = [band for band, errs in errs_by_band.items() if not _is_measured(errs, fid_idx)]
+            if unmeasured:
+                failed.append(f"{name} ({dim_name}): no finite error in {', '.join(unmeasured)}")
+                continue
+
             mean_err = worst_fiducial_error(mean_by_band, fid_idx)
             max_err = worst_fiducial_error(errs_by_band, fid_idx)
 
-            name = f"#{cfg_idx} {config.get('jet_type', '?')}/{config.get('medium', '?')}/{config.get('radiation', '?')}"
             if mean_err >= MEAN_ERROR_THRESHOLD:
                 failed.append(f"{name} ({dim_name}): mean_error={mean_err:.1%} >= {MEAN_ERROR_THRESHOLD:.0%}")
             elif max_err >= MAX_ERROR_THRESHOLD:
@@ -59,7 +70,7 @@ def check_benchmark_results(json_path, strict=False):
                 passed += 1
 
     if failed:
-        msg = f"{_bold_red('Benchmark FAILED')}: {len(failed)} configurations failed\n"
+        msg = f"{_bold_red('Benchmark FAILED')}: {len(failed)} of {total} scans failed\n"
         for f in failed[:5]:
             msg += f"  - {_red(f)}\n"
         if len(failed) > 5:

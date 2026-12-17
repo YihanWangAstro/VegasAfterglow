@@ -475,8 +475,9 @@ def spectrum_figures(viz, grid):
         guides = []
         for s in (grid.get(med, {}).get(regime, {}) or {}).get("segments", []):
             if s.get("expected") is not None and s.get("nu_low") and s.get("nu_high"):
+                measured = "not measured" if s["measured"] is None else f"measured {s['measured']:+.3f}"
                 guides.append((s["nu_low"], s["nu_high"], s["expected"],
-                               f"{s['segment']}: measured {s['measured']:+.3f}, "
+                               f"{s['segment']}: {measured}, "
                                f"expected {s.get('expected_expr', s['expected'])}"))
         vlines = [(rd.get("nu_a"), "ν_a", "#45AB8A"), (rd.get("nu_m"), "ν_m", "#4DA5BB"),
                   (rd.get("nu_c"), "ν_c", "#D46565")]
