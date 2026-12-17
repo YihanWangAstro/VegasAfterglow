@@ -51,12 +51,22 @@ def _check_choice(value, registry, kind: str) -> None:
 _reported_failures: set = set()
 
 
+def _warn_once_per_fit(reason: str, where: str = "") -> None:
+    """Log the first few distinct failures of a fit; the sampler itself sees -inf."""
+    if reason not in _reported_failures and len(_reported_failures) < 5:
+        _reported_failures.add(reason)
+        logger.warning(
+            "Likelihood evaluation failed (treated as -inf): %s%s", reason, where
+        )
+
+
 def _report_failed_evaluation(exc: Exception) -> None:
-    """Log the first few distinct evaluation errors; the sampler itself sees -inf."""
-    key = f"{type(exc).__name__}: {exc}"
-    if key not in _reported_failures and len(_reported_failures) < 5:
-        _reported_failures.add(key)
-        logger.warning("Likelihood evaluation failed (treated as -inf): %s", key)
+    _warn_once_per_fit(f"{type(exc).__name__}: {exc}")
+
+
+def _report_non_finite_chi2(chi2: float, labels, theta) -> None:
+    point = ", ".join(f"{name}={value:.6g}" for name, value in zip(labels, theta))
+    _warn_once_per_fit(f"non-finite chi2 ({chi2})", f" at {point}")
 
 
 # --- Default Jet/Medium Factories ---
@@ -217,6 +227,7 @@ class AfterglowLikelihood(bilby.Likelihood):
             params = self._transformer(self._theta)
             chi2 = self._fitter._evaluate(params)
             if not np.isfinite(chi2):
+                _report_non_finite_chi2(chi2, self.param_keys, self._theta)
                 return -np.inf
             return self._log_likelihood_fn(chi2)
         except Exception as exc:

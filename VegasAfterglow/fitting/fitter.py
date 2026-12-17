@@ -18,6 +18,7 @@ from .utils import (
     _check_choice,
     _default_jet_factory,
     _default_medium_factory,
+    _reported_failures,
 )
 
 logger = logging.getLogger(__name__)
@@ -1082,6 +1083,7 @@ class Fitter:
         from .samplers import fit_bilby, fit_emcee
 
         self.validate_parameters(param_defs)
+        _reported_failures.clear()
         defs = list(param_defs)
         self._param_defs = defs
 

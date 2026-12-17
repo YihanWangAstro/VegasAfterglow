@@ -24,6 +24,7 @@ from .utils import (
     ThreadPoolWithClose,
     _get_latex_label,
     _report_failed_evaluation,
+    _report_non_finite_chi2,
     get_optimal_nwalkers,
     get_optimal_queue_size,
 )
@@ -65,6 +66,7 @@ def fit_emcee(
             params = transformer(theta)
             chi2 = fitter._evaluate(params)
             if not np.isfinite(chi2):
+                _report_non_finite_chi2(chi2, labels, theta)
                 return -np.inf
             return log_likelihood_fn(chi2)
         except Exception as exc:
