@@ -110,6 +110,12 @@ markers = [
   "corners: parameter-space corner sweep (finiteness/positivity across all switches)",
 ]
 
+[tool.coverage.run]
+# source_pkgs, not --cov=VegasAfterglow: from the repo root that name resolves to
+# the source directory, so a non-editable install reports 0%.
+source_pkgs = ["VegasAfterglow"]
+omit = ["*/_version.py"]
+
 [tool.cibuildwheel]
 test-command = "python -c \"from VegasAfterglow import Model, TophatJet, ISM, Observer, Radiation; print('OK')\""
 build-verbosity = 0

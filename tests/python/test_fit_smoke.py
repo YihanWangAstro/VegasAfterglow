@@ -86,7 +86,7 @@ def test_fit_summary_renders(fit_result):
 class TestLogFluxLikelihood:
     """The likelihood evaluates chi2 in ln-flux space with sigma_ln = err/F."""
 
-    @pytest.fixture(scope="class")
+    @pytest.fixture
     def data(self):
         """Synthetic optical light curve offset 1.3x from the fitting model."""
         t = np.logspace(3.5, 5.5, 10)

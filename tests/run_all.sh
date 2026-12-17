@@ -133,7 +133,7 @@ if [ $RUN_PY -eq 1 ]; then
     if [ $DO_COV -eq 1 ]; then
         python -c "import pytest_cov" 2>/dev/null \
             || { echo "${RED}--cov needs pytest-cov:${RESET} pip install pytest-cov"; exit 2; }
-        PYTEST_ARGS+=(--cov=VegasAfterglow --cov-report=term --cov-report=html)
+        PYTEST_ARGS+=(--cov --cov-report=term --cov-report=html)
     fi
     run_tier "Python tests (pytest)" python -m pytest "${PYTEST_ARGS[@]}"
 fi
