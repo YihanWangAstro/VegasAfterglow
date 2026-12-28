@@ -1,6 +1,122 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "papers": [
+  {
+   "figures": [],
+   "usage": "unverified",
+   "key": "W7223384388",
+   "title": "GRB 180620A: Detected Signatures of Precessing Magnetars in the Optical Afterglows of Gamma-Ray Bursts",
+   "year": 2026,
+   "date": "2026-12-23",
+   "type": "article",
+   "authors": [
+    "Hao Lou",
+    "Xiang-Gao Wang",
+    "Liang-Jun Chen",
+    "WeiKang Zheng",
+    "Xiao-Li Huang",
+    "En\u2010Wei Liang",
+    "Alexei Vladimir Filippenko"
+   ],
+   "journal": "Research in Astronomy and Astrophysics",
+   "doi": "10.1088/1674-4527/aeb8c0",
+   "arxiv": null,
+   "abstract": "Gamma-ray bursts (GRBs) powered by precessing magnetars have been extensively studied in the X-ray band, whereas clear signatures of such effects in the optical band have not yet been identified. In this work, we present multiwavelength optical observations of the afterglow of GRB 180620A and investigate the physical origin of its unusual optical behavior. The optical light curve exhibits two bumps: the first peaks at \u223c250 s, and the second extends from \u223c10 3 to \u223c10 4 s. These features are difficult to explain using the standard external shock afterglow model. By analyzing the temporal and spectral properties of GRB 180620A, we find that the second bump likely shares the same physical origin as the contemporaneous X-ray emission, whereas the first bump does not. Based on this interpretation, we perform modeling and show that the first bump can be explained by forward-shock emission with energy injection, while the second bump can be attributed to emission through spin-down of a magnetar with precession which is analogous to the physical mechanism proposed for the X-ray afterglow. Our results suggest that the effects of magnetar precession can also manifest in the optical afterglow, thereby extending investigations for the influence of magnetar precession on GRB radiation to the optical band.",
+   "institutes": [
+    {
+     "id": "I150807315",
+     "name": "Guangxi University",
+     "ror": "https://ror.org/02c9qn167",
+     "country": "China",
+     "city": "Nanning",
+     "lat": 22.816669464111328,
+     "lng": 108.3166732788086,
+     "homepage": "https://www.gxu.edu.cn",
+     "logo": "https://www.google.com/s2/favicons?domain=gxu.edu.cn&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I95457486",
+     "name": "University of California, Berkeley",
+     "ror": "https://ror.org/01an7q238",
+     "country": "United States",
+     "city": "Berkeley",
+     "lat": 37.87159,
+     "lng": -122.27275,
+     "homepage": "https://www.berkeley.edu",
+     "logo": "https://www.google.com/s2/favicons?domain=berkeley.edu&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites"
+   ]
+  },
+  {
+   "figures": [
+    {
+     "file": "figures/W7147014040_0.png",
+     "caption": "Schematic illustration of a two-component jet structure and the associated forward\u2013reverse shock pairs formed in both the jet core and the wing. The top panel depicts the case of a fast wing, in which the emission is relativistically beamed away from an on-axis observer. The bottom panel shows the case of a slower wing, where the wing emission lies within the observer\u2019s beaming cone and is therefore detectable. The \u2026",
+     "matched": false
+    }
+   ],
+   "usage": "used",
+   "key": "W7147014040",
+   "title": "Systematic study of afterglow emission from forward and reverse shocks in two-component GRB jets",
+   "year": 2026,
+   "date": "2026-12-22",
+   "type": "article",
+   "authors": [
+    "Olzhas Mukazhanov",
+    "Ernazar B. Abdikamalov",
+    "Paz Beniamini"
+   ],
+   "journal": "Physical Review D",
+   "doi": "10.1103/1ykd-yjwf",
+   "arxiv": "2603.27225",
+   "abstract": "Two-component jets are frequently invoked to explain complex features in gamma-ray burst (GRB) afterglows, such as late-time rebrightening and chromatic breaks. While many studies fit these models to individual events, a systematic exploration mapping the broader parameter space, particularly the reverse shock contribution, is currently lacking. We present such an exploration using the VegasAfterglow code, considering both constant-density and wind-like environments and both thin- and thick-shell regimes. We focus on on-axis observers and demonstrate that our results are also applicable to observers located within the jet core. In most of our models, the early emission is dominated by the forward shock of the narrow core. The wing contributes later, and whether it produces a distinct rebrightening or merely extends the shallow decay phase is set primarily by the ratio of the energies of the two components. A visible rebrightening in the forward shock requires the wing\u2019s isotropic-equivalent energy to exceed the core\u2019s. In the reverse shock, the rapid decay of the core emission allows a distinct bump to emerge even when the wing and core energies are comparable. Because the two components carry different energies, a given observing band can lie in different segments of their respective synchrotron spectra. Consequently, the wing\u2019s emergence can be accompanied by a change in spectral index. When the wing\u2019s initial Lorentz factor exceeds $1/\\theta_{\\rm n}$ , where $\\theta_{\\rm n}$ is the angular size of the jet core, its emission is initially beamed away from an on-axis observer. As the flow decelerates it comes into view, and the debeaming produces a steep rise with temporal slopes as steep as about 4.5 . This rise peaks shortly after the core jet break, masking it and leaving only the wing\u2019s late-time break observable. Conversely, slower wings are visible from the start and rise more gradually. Because their emission does not overtake the core near its jet break, the core\u2019s break remains observable, followed by a second break when the wing itself decelerates. This yields a distinct double-break morphology. Regardless of the wing\u2019s initial Lorentz factor, the final post-jet-break decay is unaffected by the wing\u2019s emergence, and its slope remains shallower than \u2212 p in the absence of lateral spreading. Ultimately, the forward shock dominates the total flux across most of the parameter space. The reverse shock becomes competitive only when it is much more strongly magnetized than the forward shock. The required contrast is lower for thick shells, where the engine duration mainly sets the epoch of the reverse-shock peak.",
+   "institutes": [
+    {
+     "id": "052bx8q98",
+     "name": "Nazarbayev University",
+     "ror": "https://ror.org/052bx8q98",
+     "country": "Kazakhstan",
+     "city": "Astana",
+     "lat": 51.1801,
+     "lng": 71.44598,
+     "homepage": "https://nu.edu.kz/",
+     "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I164950643",
+     "name": "Open University of Israel",
+     "ror": "https://ror.org/027z64205",
+     "country": "Israel",
+     "city": "Raanana",
+     "lat": 32.18360137939453,
+     "lng": 34.87385940551758,
+     "homepage": "http://www-e.openu.ac.il/",
+     "logo": "https://www.google.com/s2/favicons?domain=www-e.openu.ac.il&sz=64"
+    },
+    {
+     "id": "I193531525",
+     "name": "George Washington University",
+     "ror": "https://ror.org/00y4zzh67",
+     "country": "United States",
+     "city": "Washington",
+     "lat": 38.89511,
+     "lng": -77.03637,
+     "homepage": "http://www.gwu.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites",
+    "openalex:fulltext"
+   ]
+  },
   {
    "figures": [
     {
@@ -268,71 +384,6 @@
    ]
   },
   {
-   "figures": [
-    {
-     "file": "figures/W7147014040_0.png",
-     "caption": "Schematic illustration of a two-component jet structure and the associated forward\u2013reverse shock pairs formed in both the jet core and the wing. The top panel depicts the case of a fast wing, in which the emission is relativistically beamed away from an on-axis observer. The bottom panel shows the case of a slower wing, where the wing emission lies within the observer\u2019s beaming cone and is therefore detectable. The \u2026",
-     "matched": false
-    }
-   ],
-   "usage": "used",
-   "key": "W7147014040",
-   "title": "Systematic study of afterglow emission from forward and reverse shocks in two-component GRB jets",
-   "year": 2026,
-   "date": "2026-11-30",
-   "type": "article",
-   "authors": [
-    "Olzhas Mukazhanov",
-    "Ernazar B. Abdikamalov",
-    "Paz Beniamini"
-   ],
-   "journal": "Physical Review D",
-   "doi": "10.1103/1ykd-yjwf",
-   "arxiv": "2603.27225",
-   "abstract": "Two-component jets are frequently invoked to explain complex features in gamma-ray burst (GRB) afterglows, such as late-time rebrightening and chromatic breaks. While many studies fit these models to individual events, a systematic exploration mapping the broader parameter space, particularly the reverse shock contribution, is currently lacking. We present such an exploration using the VegasAfterglow code, considering both constant-density and wind-like environments and both thin- and thick-shell regimes. We focus on on-axis observers and demonstrate that our results are also applicable to observers located within the jet core. In most of our models, the early emission is dominated by the forward shock of the narrow core. The wing contributes later, and whether it produces a distinct rebrightening or merely extends the shallow decay phase is set primarily by the ratio of the energies of the two components. A visible rebrightening in the forward shock requires the wing\u2019s isotropic-equivalent energy to exceed the core\u2019s. In the reverse shock, the rapid decay of the core emission allows a distinct bump to emerge even when the wing and core energies are comparable. Because the two components carry different energies, a given observing band can lie in different segments of their respective synchrotron spectra. Consequently, the wing\u2019s emergence can be accompanied by a change in spectral index. When the wing\u2019s initial Lorentz factor exceeds $1/\\theta_{\\rm n}$ , where $\\theta_{\\rm n}$ is the angular size of the jet core, its emission is initially beamed away from an on-axis observer. As the flow decelerates it comes into view, and the debeaming produces a steep rise with temporal slopes as steep as about 4.5 . This rise peaks shortly after the core jet break, masking it and leaving only the wing\u2019s late-time break observable. Conversely, slower wings are visible from the start and rise more gradually. Because their emission does not overtake the core near its jet break, the core\u2019s break remains observable, followed by a second break when the wing itself decelerates. This yields a distinct double-break morphology. Regardless of the wing\u2019s initial Lorentz factor, the final post-jet-break decay is unaffected by the wing\u2019s emergence, and its slope remains shallower than \u2212 p in the absence of lateral spreading. Ultimately, the forward shock dominates the total flux across most of the parameter space. The reverse shock becomes competitive only when it is much more strongly magnetized than the forward shock. The required contrast is lower for thick shells, where the engine duration mainly sets the epoch of the reverse-shock peak.",
-   "institutes": [
-    {
-     "id": "052bx8q98",
-     "name": "Nazarbayev University",
-     "ror": "https://ror.org/052bx8q98",
-     "country": "Kazakhstan",
-     "city": "Astana",
-     "lat": 51.1801,
-     "lng": 71.44598,
-     "homepage": "https://nu.edu.kz/",
-     "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64"
-    }
-   ],
-   "co_institutes": [
-    {
-     "id": "I164950643",
-     "name": "Open University of Israel",
-     "ror": "https://ror.org/027z64205",
-     "country": "Israel",
-     "city": "Raanana",
-     "lat": 32.18360137939453,
-     "lng": 34.87385940551758,
-     "homepage": "http://www-e.openu.ac.il/",
-     "logo": "https://www.google.com/s2/favicons?domain=www-e.openu.ac.il&sz=64"
-    },
-    {
-     "id": "I193531525",
-     "name": "George Washington University",
-     "ror": "https://ror.org/00y4zzh67",
-     "country": "United States",
-     "city": "Washington",
-     "lat": 38.89511,
-     "lng": -77.03637,
-     "homepage": "http://www.gwu.edu/",
-     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
-    }
-   ],
-   "sources": [
-    "openalex:cites",
-    "openalex:fulltext"
-   ]
-  },
-  {
    "figures": [],
    "usage": "unverified",
    "key": "W7236999835",
@@ -584,7 +635,7 @@
     "Z-H Yao",
     "Q. Wu",
     "C. -Y. Dai",
-    "A. V. Filippenko",
+    "Alexei Vladimir Filippenko",
     "B. Schneider",
     "B. Kumar",
     "B. Cordier",
@@ -1301,58 +1352,6 @@
    ]
   },
   {
-   "figures": [],
-   "usage": "unverified",
-   "key": "W7223384388",
-   "title": "GRB 180620A: Detected Signatures of Precessing Magnetars in the Optical Afterglows of Gamma-Ray Bursts",
-   "year": 2026,
-   "date": "2026-10-23",
-   "type": "article",
-   "authors": [
-    "Hao Lou",
-    "Xianggao Wang",
-    "Liang-Jun Chen",
-    "Weikang Zheng",
-    "Xiao-Li Huang",
-    "En\u2010Wei Liang",
-    "A. V. Filippenko"
-   ],
-   "journal": "Research in Astronomy and Astrophysics",
-   "doi": "10.1088/1674-4527/aeb8c0",
-   "arxiv": null,
-   "abstract": "Gamma-ray bursts (GRBs) powered by precessing magnetars have been extensively studied in the X-ray band, whereas clear signatures of such effects in the optical band have not yet been identified. In this work, we present multiwavelength optical observations of the afterglow of GRB 180620A and investigate the physical origin of its unusual optical behavior. The optical light curve exhibits two bumps: the first peaks at ~ 250 s, and the second extends from ~ 10 3 s to ~ 10 4 s. These features are difficult to explain using the standard external shock afterglow model. By analyzing the temporal and spectral properties of GRB 180620A, we find that the second bump likely shares the same physical origin as the contemporaneous X-ray emission, whereas the first bump does not. Based on this interpretation, we perform modeling and show that the first bump can be explained by forward-shock emission with energy injection, while the second bump can be attributed to emission through spin-down of a magnetar with precession which is analogous to the physical mechanism proposed for the X-ray afterglow. Our results suggest that the effects of magnetar precession can also manifest in the optical afterglow, thereby extending investigations for the influence of magnetar precession on GRB radiation to the optical band.",
-   "institutes": [
-    {
-     "id": "I150807315",
-     "name": "Guangxi University",
-     "ror": "https://ror.org/02c9qn167",
-     "country": "China",
-     "city": "Nanning",
-     "lat": 22.816669464111328,
-     "lng": 108.3166732788086,
-     "homepage": "https://www.gxu.edu.cn",
-     "logo": "https://www.google.com/s2/favicons?domain=gxu.edu.cn&sz=64"
-    }
-   ],
-   "co_institutes": [
-    {
-     "id": "I95457486",
-     "name": "University of California, Berkeley",
-     "ror": "https://ror.org/01an7q238",
-     "country": "United States",
-     "city": "Berkeley",
-     "lat": 37.87159,
-     "lng": -122.27275,
-     "homepage": "https://www.berkeley.edu",
-     "logo": "https://www.google.com/s2/favicons?domain=berkeley.edu&sz=64"
-    }
-   ],
-   "sources": [
-    "openalex:cites",
-    "openalex:fulltext"
-   ]
-  },
-  {
    "figures": [
     {
      "file": "figures/W7222461819_0.png",
@@ -1380,7 +1379,7 @@
     "Jie Hu",
     "QiuJu Huang",
     "Yanlong Hua",
-    "Yongfeng Huang",
+    "Yong-Feng Huang",
     "HongGuang Li",
     "Xiangkun Liu",
     "Xiaowei Liu",
@@ -1621,142 +1620,12 @@
    ]
   },
   {
-   "figures": [
-    {
-     "file": "figures/W7220380531_0.png",
-     "caption": "Comparison between the observed size evolution of GRB\\,221009A and the prediction of the afterglow models proposed in the literature. The blue squares show the VLBI observations at 5\\,GHz, while the predicted angular sizes of the models derived with VegasAfterglow are displayed with colours and styles that follow the legend of Fig.\\,.",
-     "matched": true
-    }
-   ],
-   "usage": "used",
-   "key": "W7220380531",
-   "title": "Comparing the size evolution of GRB 221009A with afterglow models",
-   "year": 2026,
-   "date": "2026-10-02",
-   "type": "preprint",
-   "authors": [
-    "Stefano Giarratana",
-    "Om Sharan Salafia",
-    "Benito Marcote",
-    "Zsolt Paragi",
-    "M. Giroletti",
-    "Giancarlo Ghirlanda",
-    "Lara Nava",
-    "Alexander J. van der Horst",
-    "James K. Leung",
-    "L. Rhodes",
-    "P. G. Edwards",
-    "M. P\u00e9rez-Torres",
-    "J. Yang"
-   ],
-   "journal": "arXiv",
-   "doi": "10.48550/arxiv.2610.02988",
-   "arxiv": "2610.02988",
-   "abstract": "We present very long baseline interferometry (VLBI) observations of GRB221009A obtained with the global-VLBI network at 5 GHz between 231 and 750 days after the burst. The quality of our observations allowed us to measure the sub-milliarcsecond full-width at half maximum of the source surface brightness distribution with a one-sigma equivalent error of 13% and 30% at 231 and 391 days post-burst, respectively. By fitting the temporal evolution of these new size measurements alongside those previously published in the literature at 5 and 8 GHz with a single power law $\\propto t^a$, we find a slope of $a = 0.52^{+0.14}_{-0.12}$. Using the public code VegasAfterglow, we model the 5 GHz size evolution considering the afterglow emission of the forward shock produced by a jet decelerating in either a homogeneous interstellar medium (ISM) or into a surrounding medium with a wind-like density profile. The model constrains the collimation-corrected Sedov ratio, that is, the ratio of the jet kinetic energy $E_\\mathrm{jet}$ to the density of the surrounding medium ($n$ in the ISM scenario, or $A_\\star$ in the wind scenario), in the range $\\log[(E_\\mathrm{jet}/n)\\,\\mathrm{erg}^{-1}\\,\\mathrm{cm}^{-3}] = 54.2^{+0.4}_{-0.5}$ for the ISM scenario and $\\log[(E_\\mathrm{jet}/A_\\star)\\,\\mathrm{erg}^{-1}] = 51.7^{+0.4}_{-0.2}$ for the wind scenario. Among the works in the literature that fit the light curves and spectra of GRB221009A based on the standard afterglow model, and which can be reproduced with VegasAfterglow, none has best-fitting parameters that are compatible with these constraints within $2\u03c3$. Moreover, we show that their predicted size evolution is not compatible with the observed one. Our results highlight the importance of size measurements of GRB afterglows as an independent probe of their dynamics, structure, and emission mechanisms.",
-   "institutes": [
-    {
-     "id": "006dmc180",
-     "name": "Joint Institute for VLBI ERIC",
-     "ror": "https://ror.org/006dmc180",
-     "country": "The Netherlands",
-     "city": "Dwingeloo",
-     "lat": 52.83417,
-     "lng": 6.36944,
-     "homepage": "https://jive.eu",
-     "logo": "https://www.google.com/s2/favicons?domain=jive.eu&sz=64"
-    }
-   ],
-   "co_institutes": [
-    {
-     "id": "I4210140564",
-     "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",
-     "ror": "https://ror.org/03xejxm22",
-     "country": "Italy",
-     "city": "Milan",
-     "lat": 45.464271545410156,
-     "lng": 9.189510345458984,
-     "homepage": "https://www.mib.infn.it",
-     "logo": "https://www.google.com/s2/favicons?domain=mib.infn.it&sz=64"
-    },
-    {
-     "id": "I80584463",
-     "name": "Joint Institute for VLBI ERIC",
-     "ror": "https://ror.org/006dmc180",
-     "country": "The Netherlands",
-     "city": "Dwingeloo",
-     "lat": 52.83417,
-     "lng": 6.36944,
-     "homepage": "https://jive.eu",
-     "logo": "https://www.google.com/s2/favicons?domain=jive.eu&sz=64"
-    },
-    {
-     "id": "I922237871",
-     "name": "Netherlands Institute for Radio Astronomy",
-     "ror": "https://ror.org/000k1q888",
-     "country": "The Netherlands",
-     "city": "Dwingeloo",
-     "lat": 52.83417,
-     "lng": 6.36944,
-     "homepage": "https://www.astron.nl",
-     "logo": "https://www.google.com/s2/favicons?domain=astron.nl&sz=64"
-    },
-    {
-     "id": "I193531525",
-     "name": "George Washington University",
-     "ror": "https://ror.org/00y4zzh67",
-     "country": "United States",
-     "city": "Washington",
-     "lat": 38.89511,
-     "lng": -77.03637,
-     "homepage": "http://www.gwu.edu/",
-     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
-    },
-    {
-     "id": "I5023651",
-     "name": "McGill University",
-     "ror": "https://ror.org/01pxwe438",
-     "country": "Canada",
-     "city": "Montreal",
-     "lat": 45.50884,
-     "lng": -73.58781,
-     "homepage": "https://www.mcgill.ca",
-     "logo": "https://www.google.com/s2/favicons?domain=mcgill.ca&sz=64"
-    },
-    {
-     "id": "I4210146430",
-     "name": "Astronomy and Space",
-     "ror": "https://ror.org/04ynn1b95",
-     "country": "Australia",
-     "city": "Marsfield",
-     "lat": -33.77958679199219,
-     "lng": 151.10061645507812,
-     "homepage": "http://www.csiro.au/en/Research/Astronomy",
-     "logo": "https://www.google.com/s2/favicons?domain=csiro.au&sz=64"
-    },
-    {
-     "id": "I66862912",
-     "name": "Chalmers University of Technology",
-     "ror": "https://ror.org/040wg7k59",
-     "country": "Sweden",
-     "city": "Gothenburg",
-     "lat": 57.70716,
-     "lng": 11.96679,
-     "homepage": "https://www.chalmers.se",
-     "logo": "https://www.google.com/s2/favicons?domain=chalmers.se&sz=64"
-    }
-   ],
-   "sources": [
-    "openalex:cites",
-    "openalex:fulltext"
-   ]
-  },
-  {
    "figures": [],
    "usage": "unverified",
    "key": "W7201850279",
    "title": "XRF 241001A/SN 2024aiiq: A faint soft X-ray transient detected by SVOM with a broad-line type Ic supernova revealed by JWST",
    "year": 2026,
-   "date": "2026-10-01",
+   "date": "2026-10-06",
    "type": "article",
    "authors": [
     "Benjamin Schneider",
@@ -1770,7 +1639,7 @@
     "Nikhil Sarin",
     "N.A. Rakotondrainibe",
     "Antonio Martin-Carrillo",
-    "J. T. Palmerio",
+    "Jesse T. Palmerio",
     "Christina C. Th\u00f6ne",
     "L. Li",
     "Andrea Saccardi",
@@ -2299,6 +2168,136 @@
    ]
   },
   {
+   "figures": [
+    {
+     "file": "figures/W7220380531_0.png",
+     "caption": "Comparison between the observed size evolution of GRB\\,221009A and the prediction of the afterglow models proposed in the literature. The blue squares show the VLBI observations at 5\\,GHz, while the predicted angular sizes of the models derived with VegasAfterglow are displayed with colours and styles that follow the legend of Fig.\\,.",
+     "matched": true
+    }
+   ],
+   "usage": "used",
+   "key": "W7220380531",
+   "title": "Comparing the size evolution of GRB 221009A with afterglow models",
+   "year": 2026,
+   "date": "2026-10-02",
+   "type": "preprint",
+   "authors": [
+    "Stefano Giarratana",
+    "Om Sharan Salafia",
+    "Benito Marcote",
+    "Zsolt Paragi",
+    "M. Giroletti",
+    "Giancarlo Ghirlanda",
+    "Lara Nava",
+    "Alexander J. van der Horst",
+    "James K. Leung",
+    "L. Rhodes",
+    "P. G. Edwards",
+    "M. P\u00e9rez-Torres",
+    "J. Yang"
+   ],
+   "journal": "arXiv",
+   "doi": "10.48550/arxiv.2610.02988",
+   "arxiv": "2610.02988",
+   "abstract": "We present very long baseline interferometry (VLBI) observations of GRB221009A obtained with the global-VLBI network at 5 GHz between 231 and 750 days after the burst. The quality of our observations allowed us to measure the sub-milliarcsecond full-width at half maximum of the source surface brightness distribution with a one-sigma equivalent error of 13% and 30% at 231 and 391 days post-burst, respectively. By fitting the temporal evolution of these new size measurements alongside those previously published in the literature at 5 and 8 GHz with a single power law $\\propto t^a$, we find a slope of $a = 0.52^{+0.14}_{-0.12}$. Using the public code VegasAfterglow, we model the 5 GHz size evolution considering the afterglow emission of the forward shock produced by a jet decelerating in either a homogeneous interstellar medium (ISM) or into a surrounding medium with a wind-like density profile. The model constrains the collimation-corrected Sedov ratio, that is, the ratio of the jet kinetic energy $E_\\mathrm{jet}$ to the density of the surrounding medium ($n$ in the ISM scenario, or $A_\\star$ in the wind scenario), in the range $\\log[(E_\\mathrm{jet}/n)\\,\\mathrm{erg}^{-1}\\,\\mathrm{cm}^{-3}] = 54.2^{+0.4}_{-0.5}$ for the ISM scenario and $\\log[(E_\\mathrm{jet}/A_\\star)\\,\\mathrm{erg}^{-1}] = 51.7^{+0.4}_{-0.2}$ for the wind scenario. Among the works in the literature that fit the light curves and spectra of GRB221009A based on the standard afterglow model, and which can be reproduced with VegasAfterglow, none has best-fitting parameters that are compatible with these constraints within $2\u03c3$. Moreover, we show that their predicted size evolution is not compatible with the observed one. Our results highlight the importance of size measurements of GRB afterglows as an independent probe of their dynamics, structure, and emission mechanisms.",
+   "institutes": [
+    {
+     "id": "006dmc180",
+     "name": "Joint Institute for VLBI ERIC",
+     "ror": "https://ror.org/006dmc180",
+     "country": "The Netherlands",
+     "city": "Dwingeloo",
+     "lat": 52.83417,
+     "lng": 6.36944,
+     "homepage": "https://jive.eu",
+     "logo": "https://www.google.com/s2/favicons?domain=jive.eu&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I4210140564",
+     "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",
+     "ror": "https://ror.org/03xejxm22",
+     "country": "Italy",
+     "city": "Milan",
+     "lat": 45.464271545410156,
+     "lng": 9.189510345458984,
+     "homepage": "https://www.mib.infn.it",
+     "logo": "https://www.google.com/s2/favicons?domain=mib.infn.it&sz=64"
+    },
+    {
+     "id": "I80584463",
+     "name": "Joint Institute for VLBI ERIC",
+     "ror": "https://ror.org/006dmc180",
+     "country": "The Netherlands",
+     "city": "Dwingeloo",
+     "lat": 52.83417,
+     "lng": 6.36944,
+     "homepage": "https://jive.eu",
+     "logo": "https://www.google.com/s2/favicons?domain=jive.eu&sz=64"
+    },
+    {
+     "id": "I922237871",
+     "name": "Netherlands Institute for Radio Astronomy",
+     "ror": "https://ror.org/000k1q888",
+     "country": "The Netherlands",
+     "city": "Dwingeloo",
+     "lat": 52.83417,
+     "lng": 6.36944,
+     "homepage": "https://www.astron.nl",
+     "logo": "https://www.google.com/s2/favicons?domain=astron.nl&sz=64"
+    },
+    {
+     "id": "I193531525",
+     "name": "George Washington University",
+     "ror": "https://ror.org/00y4zzh67",
+     "country": "United States",
+     "city": "Washington",
+     "lat": 38.89511,
+     "lng": -77.03637,
+     "homepage": "http://www.gwu.edu/",
+     "logo": "https://www.google.com/s2/favicons?domain=gwu.edu&sz=64"
+    },
+    {
+     "id": "I5023651",
+     "name": "McGill University",
+     "ror": "https://ror.org/01pxwe438",
+     "country": "Canada",
+     "city": "Montreal",
+     "lat": 45.50884,
+     "lng": -73.58781,
+     "homepage": "https://www.mcgill.ca",
+     "logo": "https://www.google.com/s2/favicons?domain=mcgill.ca&sz=64"
+    },
+    {
+     "id": "I4210146430",
+     "name": "Astronomy and Space",
+     "ror": "https://ror.org/04ynn1b95",
+     "country": "Australia",
+     "city": "Marsfield",
+     "lat": -33.77958679199219,
+     "lng": 151.10061645507812,
+     "homepage": "http://www.csiro.au/en/Research/Astronomy",
+     "logo": "https://www.google.com/s2/favicons?domain=csiro.au&sz=64"
+    },
+    {
+     "id": "I66862912",
+     "name": "Chalmers University of Technology",
+     "ror": "https://ror.org/040wg7k59",
+     "country": "Sweden",
+     "city": "Gothenburg",
+     "lat": 57.70716,
+     "lng": 11.96679,
+     "homepage": "https://www.chalmers.se",
+     "logo": "https://www.google.com/s2/favicons?domain=chalmers.se&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites",
+    "openalex:fulltext"
+   ]
+  },
+  {
    "figures": [],
    "usage": "unverified",
    "key": "W7223700083",
@@ -2358,7 +2357,7 @@
     "J. E. Andrews",
     "Kate D. Alexander",
     "Yize Dong",
-    "Carl Fields",
+    "Carl Edward Fields Jr.",
     "Emily T. Hoang",
     "Griffin Hosseinzadeh",
     "Brian Hsu",
@@ -2366,7 +2365,7 @@
     "Saurabh W. Jha",
     "J. Johansson",
     "Jeniveve Pearson",
-    "M. Lundquist",
+    "Michael J. Lundquist",
     "Darshana Mehta",
     "Aidan Martas",
     "Maryam Modjaz",
@@ -2953,9 +2952,9 @@
     "Igor Andreoni",
     "Aleksandra Bochenek",
     "Alessandra Corsi",
-    "C. Fremling",
+    "Christoffer U Fremling",
     "Anna Y. Q. Ho",
-    "M. M. Kasliwal",
+    "Mansi M. Kasliwal",
     "Geoffrey Mo",
     "Anirudh Salgundi",
     "Kendall I. Sippy",
@@ -3419,7 +3418,7 @@
     "Christoph Ries",
     "Geoffrey Ryan",
     "David J. Schlegel",
-    "Michael Schmidt",
+    "M. J. Schmidt",
     "Silona Wilke",
     "Yu-Han Yang"
    ],
@@ -3923,11 +3922,11 @@
     "Eli Wiston",
     "Fabio De Colle",
     "Tracy E. Clarke",
-    "Wendy Peters",
+    "Wendy M. Peters",
     "Paz Beniamini",
     "Wenbin Lu",
     "Rodolfo Barniol Duran",
-    "M. F. Bietenholz",
+    "Michael F. Bietenholz",
     "Collin T. Christy",
     "Deanne L. Coppejans",
     "Maria R. Drout",
@@ -4246,7 +4245,7 @@
    "date": "2026-06-08",
    "type": "article",
    "authors": [
-    "K X Chen",
+    "Ken Chen",
     "Zi-Gao Dai"
    ],
    "journal": "The Astrophysical Journal",
@@ -4384,7 +4383,7 @@
     "Benjamin P. Gompertz",
     "P. G. Jonker",
     "Antonio Martin-Carrillo",
-    "S. Belkin",
+    "Sergey Belkin",
     "D O\u2019Neill",
     "Steve Schulze",
     "Jesper Sollerman",
@@ -4628,7 +4627,7 @@
     "Jing L\u00fc",
     "En\u2010Wei Liang",
     "Bing Zhang",
-    "A. V. Filippenko"
+    "Alexei Vladimir Filippenko"
    ],
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae595e",
@@ -4845,7 +4844,7 @@
     "B. -B. Zhang",
     "N. -C. Sun",
     "H. Gao",
-    "V. S. Dhillon",
+    "Vikram S. Dhillon",
     "J. An",
     "C. -H. Bai",
     "Antonio Martin-Carrillo",
@@ -4874,7 +4873,7 @@
     "A. Rodriguez",
     "Andrea Rossi",
     "Daniel Mata S\u00e1nchez",
-    "J. S\u00e1nchez-Sierras",
+    "Javier S\u00e1nchez-Sierras",
     "X. -J. Sun",
     "M. A. P. Torres",
     "Agnes P. C. van Hoof",
@@ -5307,8 +5306,8 @@
     "Xiao-Xuan Liu",
     "Xiao-Fei Dong",
     "Jia Ren",
-    "Wen-Long Zhang",
-    "E. Liang"
+    "Wen-Long \u6587\u9f99 Zhang \u5f20",
+    "En\u2010Wei Liang"
    ],
    "journal": "The Astrophysical Journal",
    "doi": "10.3847/1538-4357/ae469e",
@@ -5658,7 +5657,7 @@
     "Soebur Razzaque",
     "Rub\u00e9n S\u00e1nchez-Ram\u00edrez",
     "Nataly Tiurina",
-    "V. Topolev",
+    "Vladislav Topolev",
     "Chuan-Jun Wang",
     "Si-Yu Wu",
     "Yu-Xin Xin",
@@ -6096,6 +6095,123 @@
    "co_institutes": [],
    "sources": [
     "openalex:fulltext"
+   ]
+  },
+  {
+   "figures": [],
+   "usage": "cited",
+   "key": "W4415711369",
+   "title": "Efficient Bayesian analysis of kilonovae and gamma ray burst afterglows with FIESTA",
+   "year": 2025,
+   "date": "2025-12-03",
+   "type": "article",
+   "authors": [
+    "Hauke Koehn",
+    "Thibeau Wouters",
+    "Peter T. H. Pang",
+    "Mattia Bulla",
+    "Henrik Rose",
+    "H. C. I. Wichern",
+    "Tim Dietrich"
+   ],
+   "journal": "Astronomy and Astrophysics",
+   "doi": "10.1051/0004-6361/202556626",
+   "arxiv": "2507.13807",
+   "abstract": "Gamma-ray burst (GRB) afterglows and kilonovae (KNe) are electromagnetic transients that can accompany binary neutron star (BNS) mergers. Therefore, studying their emission processes is of general interest for constraining cosmological parameters or the behavior of ultra-dense matter. One common method to analyze electromagnetic data from BNS mergers is to sample a Bayesian posterior over the parameters of a physical model for the transient. However, sampling the posterior is computationally costly and because of the many likelihood evaluations required in this process, detailed models are too expensive to be used directly in Bayesian inference. In this paper, we address the problem by introducing FIESTA, a PYTHON package to train machine learning (ML) surrogates for GRB afterglow and kilonova models that have the capacity to accelerate likelihood evaluations. Specifically, we introduce extensive ML surrogates for the state-of-the-art GRB afterglow models AFTERGLOWPY and PYBLASTAFTERGLOW, along with a new surrogate for KN emission based on the POSSIS code. Our surrogates enable evaluation of the light-curve posterior within minutes. We also provide built-in posterior sampling capabilities in FIESTA that rely on the FLOWMC package, which efficiently scale to higher dimensions when adding up to tens of nuisance sampling parameters. Because of its use of the JAX framework, FIESTA also allows for GPU acceleration during both surrogate training and posterior sampling. We applied our framework to reanalyze AT2017gfo/GRB170817A and GRB211211A with our surrogates, thus employing the new PYBLASTAFTERGLOW model for the first time in Bayesian inference.",
+   "institutes": [
+    {
+     "id": "03bnmw459",
+     "name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country": "Germany",
+     "city": "Potsdam",
+     "lat": 52.39886,
+     "lng": 13.06566,
+     "homepage": "https://www.uni-potsdam.de/en/",
+     "logo": "https://www.google.com/s2/favicons?domain=uni-potsdam.de&sz=64"
+    }
+   ],
+   "co_institutes": [
+    {
+     "id": "I193662353",
+     "name": "Utrecht University",
+     "ror": "https://ror.org/04pp8hn57",
+     "country": "The Netherlands",
+     "city": "Utrecht",
+     "lat": 52.09083,
+     "lng": 5.12222,
+     "homepage": "https://www.uu.nl",
+     "logo": "https://www.google.com/s2/favicons?domain=uu.nl&sz=64"
+    },
+    {
+     "id": "I4210093566",
+     "name": "National Institute for Subatomic Physics",
+     "ror": "https://ror.org/00f9tz983",
+     "country": "The Netherlands",
+     "city": "Amsterdam",
+     "lat": 52.37403,
+     "lng": 4.88969,
+     "homepage": "https://www.nikhef.nl/",
+     "logo": "https://www.google.com/s2/favicons?domain=nikhef.nl&sz=64"
+    },
+    {
+     "id": "I201324441",
+     "name": "University of Ferrara",
+     "ror": "https://ror.org/041zkgm14",
+     "country": "Italy",
+     "city": "Ferrara",
+     "lat": 44.83804,
+     "lng": 11.62057,
+     "homepage": "https://www.unife.it",
+     "logo": "https://www.google.com/s2/favicons?domain=unife.it&sz=64"
+    },
+    {
+     "id": "I4210107105",
+     "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Ferrara",
+     "ror": "https://ror.org/00zs3y046",
+     "country": "Italy",
+     "city": "Ferrara",
+     "lat": 44.83804,
+     "lng": 11.62057,
+     "homepage": "https://www.fe.infn.it",
+     "logo": "https://www.google.com/s2/favicons?domain=fe.infn.it&sz=64"
+    },
+    {
+     "id": "I4210124420",
+     "name": "Collurania Teramo Observatory",
+     "ror": "https://ror.org/02ttb5s67",
+     "country": "Italy",
+     "city": "Teramo",
+     "lat": 42.66122817993164,
+     "lng": 13.699009895324707,
+     "homepage": "http://www.oa-teramo.inaf.it/",
+     "logo": "https://www.google.com/s2/favicons?domain=oa-teramo.inaf.it&sz=64"
+    },
+    {
+     "id": "I96673099",
+     "name": "Technical University of Denmark",
+     "ror": "https://ror.org/04qtj9h94",
+     "country": "Denmark",
+     "city": "Kongens Lyngby",
+     "lat": 55.77043914794922,
+     "lng": 12.503780364990234,
+     "homepage": "https://dtu.dk",
+     "logo": "https://www.google.com/s2/favicons?domain=dtu.dk&sz=64"
+    },
+    {
+     "id": "I4210127646",
+     "name": "Max Planck Institute for Gravitational Physics",
+     "ror": "https://ror.org/03sry2h30",
+     "country": "Germany",
+     "city": "Potsdam",
+     "lat": 52.41638946533203,
+     "lng": 12.96916675567627,
+     "homepage": "http://www.aei.mpg.de/",
+     "logo": "https://www.google.com/s2/favicons?domain=aei.mpg.de&sz=64"
+    }
+   ],
+   "sources": [
+    "openalex:cites"
    ]
   },
   {
@@ -6548,123 +6664,6 @@
    ]
   },
   {
-   "figures": [],
-   "usage": "cited",
-   "key": "W4415711369",
-   "title": "Efficient Bayesian analysis of kilonovae and gamma ray burst afterglows with FIESTA",
-   "year": 2025,
-   "date": "2025-12-01",
-   "type": "article",
-   "authors": [
-    "Hauke Koehn",
-    "Thibeau Wouters",
-    "Peter T. H. Pang",
-    "Mattia Bulla",
-    "Henrik Rose",
-    "H. C. I. Wichern",
-    "Tim Dietrich"
-   ],
-   "journal": "Astronomy and Astrophysics",
-   "doi": "10.1051/0004-6361/202556626",
-   "arxiv": "2507.13807",
-   "abstract": "Gamma-ray burst (GRB) afterglows and kilonovae (KNe) are electromagnetic transients that can accompany binary neutron star (BNS) mergers. Therefore, studying their emission processes is of general interest for constraining cosmological parameters or the behavior of ultra-dense matter. One common method to analyze electromagnetic data from BNS mergers is to sample a Bayesian posterior over the parameters of a physical model for the transient. However, sampling the posterior is computationally costly and because of the many likelihood evaluations required in this process, detailed models are too expensive to be used directly in Bayesian inference. In this paper, we address the problem by introducing FIESTA, a PYTHON package to train machine learning (ML) surrogates for GRB afterglow and kilonova models that have the capacity to accelerate likelihood evaluations. Specifically, we introduce extensive ML surrogates for the state-of-the-art GRB afterglow models AFTERGLOWPY and PYBLASTAFTERGLOW, along with a new surrogate for KN emission based on the POSSIS code. Our surrogates enable evaluation of the light-curve posterior within minutes. We also provide built-in posterior sampling capabilities in FIESTA that rely on the FLOWMC package, which efficiently scale to higher dimensions when adding up to tens of nuisance sampling parameters. Because of its use of the JAX framework, FIESTA also allows for GPU acceleration during both surrogate training and posterior sampling. We applied our framework to reanalyze AT2017gfo/GRB170817A and GRB211211A with our surrogates, thus employing the new PYBLASTAFTERGLOW model for the first time in Bayesian inference.",
-   "institutes": [
-    {
-     "id": "03bnmw459",
-     "name": "University of Potsdam",
-     "ror": "https://ror.org/03bnmw459",
-     "country": "Germany",
-     "city": "Potsdam",
-     "lat": 52.39886,
-     "lng": 13.06566,
-     "homepage": "https://www.uni-potsdam.de/en/",
-     "logo": "https://www.google.com/s2/favicons?domain=uni-potsdam.de&sz=64"
-    }
-   ],
-   "co_institutes": [
-    {
-     "id": "I193662353",
-     "name": "Utrecht University",
-     "ror": "https://ror.org/04pp8hn57",
-     "country": "The Netherlands",
-     "city": "Utrecht",
-     "lat": 52.09083,
-     "lng": 5.12222,
-     "homepage": "https://www.uu.nl",
-     "logo": "https://www.google.com/s2/favicons?domain=uu.nl&sz=64"
-    },
-    {
-     "id": "I4210093566",
-     "name": "National Institute for Subatomic Physics",
-     "ror": "https://ror.org/00f9tz983",
-     "country": "The Netherlands",
-     "city": "Amsterdam",
-     "lat": 52.37403,
-     "lng": 4.88969,
-     "homepage": "https://www.nikhef.nl/",
-     "logo": "https://www.google.com/s2/favicons?domain=nikhef.nl&sz=64"
-    },
-    {
-     "id": "I201324441",
-     "name": "University of Ferrara",
-     "ror": "https://ror.org/041zkgm14",
-     "country": "Italy",
-     "city": "Ferrara",
-     "lat": 44.83804,
-     "lng": 11.62057,
-     "homepage": "https://www.unife.it",
-     "logo": "https://www.google.com/s2/favicons?domain=unife.it&sz=64"
-    },
-    {
-     "id": "I4210107105",
-     "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Ferrara",
-     "ror": "https://ror.org/00zs3y046",
-     "country": "Italy",
-     "city": "Ferrara",
-     "lat": 44.83804,
-     "lng": 11.62057,
-     "homepage": "https://www.fe.infn.it",
-     "logo": "https://www.google.com/s2/favicons?domain=fe.infn.it&sz=64"
-    },
-    {
-     "id": "I4210124420",
-     "name": "Collurania Teramo Observatory",
-     "ror": "https://ror.org/02ttb5s67",
-     "country": "Italy",
-     "city": "Teramo",
-     "lat": 42.66122817993164,
-     "lng": 13.699009895324707,
-     "homepage": "http://www.oa-teramo.inaf.it/",
-     "logo": "https://www.google.com/s2/favicons?domain=oa-teramo.inaf.it&sz=64"
-    },
-    {
-     "id": "I96673099",
-     "name": "Technical University of Denmark",
-     "ror": "https://ror.org/04qtj9h94",
-     "country": "Denmark",
-     "city": "Kongens Lyngby",
-     "lat": 55.77043914794922,
-     "lng": 12.503780364990234,
-     "homepage": "https://dtu.dk",
-     "logo": "https://www.google.com/s2/favicons?domain=dtu.dk&sz=64"
-    },
-    {
-     "id": "I4210127646",
-     "name": "Max Planck Institute for Gravitational Physics",
-     "ror": "https://ror.org/03sry2h30",
-     "country": "Germany",
-     "city": "Potsdam",
-     "lat": 52.41638946533203,
-     "lng": 12.96916675567627,
-     "homepage": "http://www.aei.mpg.de/",
-     "logo": "https://www.google.com/s2/favicons?domain=aei.mpg.de&sz=64"
-    }
-   ],
-   "sources": [
-    "openalex:cites"
-   ]
-  },
-  {
    "figures": [
     {
      "file": "figures/W4416715526_0.png",
@@ -6710,7 +6709,7 @@
     "Steve R. Heathcote",
     "Lei Hu",
     "Viraj R. Karambelkar",
-    "M. M. Kasliwal",
+    "Mansi M. Kasliwal",
     "Kathleen Labrie",
     "Dheeraj R. Pasham",
     "Arno Riffeser",

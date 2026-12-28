@@ -3300,5 +3300,16 @@
   "lng": 114.26667,
   "homepage": "https://qlpl.ccnu.edu.cn",
   "logo": "https://www.google.com/s2/favicons?domain=qlpl.ccnu.edu.cn&sz=64"
+ },
+ "I154893126": {
+  "id": "I154893126",
+  "name": "Guizhou Normal University",
+  "ror": "https://ror.org/02x1pa065",
+  "country": "China",
+  "city": "Guiyang",
+  "lat": 26.583330154418945,
+  "lng": 106.71666717529297,
+  "homepage": "https://gznu.edu.cn",
+  "logo": "https://www.google.com/s2/favicons?domain=gznu.edu.cn&sz=64"
  }
 }
